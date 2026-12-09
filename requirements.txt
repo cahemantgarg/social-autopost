@@ -1,4 +1,4 @@
 requests==2.34.2
 feedparser==6.0.14
-pillow==13.0.0.post1
+pillow==13.0.0
 playwright==1.65.3
