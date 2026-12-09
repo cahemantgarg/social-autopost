@@ -1,1 +1,73 @@
-# placeholder
+name: Daily LinkedIn + Instagram post
+
+on:
+  schedule:
+    - cron: "7 5 * * *"   # 05:07 UTC = 10:37 AM IST, every day
+  workflow_dispatch:       # "Run workflow" button for a manual run
+    inputs:
+      dry_run:
+        description: "Sirf bana kar dikhao, post mat karo (true/false)"
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+      OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4.1' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  # v6.1.0
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
+        with:
+          python-version: "3.12"
+      # Note: this workflow has no pull_request trigger, so strangers' forks/PRs can never run it or see secrets.
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-color-emoji
+          mkdir -p ~/.fonts
+          for w in Regular Medium SemiBold Bold ExtraBold; do
+            curl -sL -o ~/.fonts/Poppins-$w.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-$w.ttf
+          done
+          fc-cache -f
+
+      - name: Research + write + make slides
+        run: python -m autopost.main generate
+
+      - name: Save images to repo (Instagram needs a public image URL)
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add posts state
+          git diff --cached --quiet || git commit -m "Post content for $(TZ=Asia/Kolkata date +%F)"
+          git push
+          sleep 20
+
+      - name: Publish to LinkedIn + Instagram
+        run: python -m autopost.main publish
+
+      - name: Save history
+        if: always()
+        run: |
+          git add state
+          git diff --cached --quiet || (git commit -m "History $(TZ=Asia/Kolkata date +%F)" && git push)
