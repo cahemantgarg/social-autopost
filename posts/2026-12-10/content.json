@@ -1,0 +1,88 @@
+{
+  "topic": "Advance Tax 3rd Installment Due 15 December",
+  "why_trending": "The 15 December 2026 deadline for paying the 3rd installment (75% cumulative) of advance tax is approaching, carrying mandatory interest under Section 234C for defaults.",
+  "sources": [
+    "https://incometaxindia.gov.in",
+    "https://www.incometax.gov.in"
+  ],
+  "linkedin_post": "Aaj ek professional client mere Rohini office aaye.\n\nUnhone pucha: \"Sir, saal ka tax toh agle saal ITR bharte waqt ek saath de sakte hain na? Abhi December mein tax jama karne ki kya jaldi hai?\"\n\nYeh galatfahami bohot saare shop owners, consultants aur traders ko hoti hai.\n\nAsal niyam yeh hai:\nAgar pure financial year mein aapki estimated net tax liability (TDS katne ke baad) ₹10,000 ya usse zyada banti hai, toh Advance Tax dena mandatory hota hai.\n\n15 December ko Advance Tax ki teesri kist (3rd installment) ki due date hai:\n\n✔️ Cumulative 75% tax 15 December tak deposit ho jana chahiye.\n✔️ Traders, consultants, freelancers aur companies sabhi par yeh niyam laagu hota hai.\n✔️ Presumptive taxation (Section 44AD/44ADA) opt karne waale 15 March tak 100% ek baar mein pay kar sakte hain.\n✔️ Resident senior citizens (jinki koi business income nahi hai) ko advance tax se exemption hai.\n\nAgar 15 December tak 75% advance tax jama nahi kiya, toh Section 234C ke tehat 1% per month ka interest lagta hai. Saal ke aakhir mein ITR bharte waqt yeh interest kaafi bada extra bojh ban jata hai.\n\nKya aapne 15 December ki installment ke liye apna tax calculation check kar liya hai?\n\n#AdvanceTax #IncomeTax #CharteredAccountant #Rohini #Pitampura #Gurugram #DelhiBusiness #TaxCompliance",
+  "instagram_caption": "\"Tax toh ITR bharte time ek saath de denge...\" Kya aap bhi yahi sochte hain? 🛑\n\nAaj ek business owner office aaye aur unka yahi sawaal tha. Unhe lagta tha ki tax sirf financial year khatam hone ke baad bharna hota hai. Par sach yeh hai ki payment delay karne par Section 234C ke tehat 1% per month interest lagta hai.\n\nAdvance Tax ki 3rd installment 15 December 2026 tak due hai:\n\n✔️ Net tax liability ₹10,000 se zyada hone par Advance Tax mandatory hai.\n✔️ 15 December tak total estimated tax ka 75% pay hona zaroori hai.\n✔️ Freelancers, consultants, shop owners aur companies sabhi ko track karna chahiye.\n✔️ Section 44AD/44ADA waale taxpayers 15 March tak 100% pay kar sakte hain.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne apni advance tax calculation verify kar li hai? Comment karke batayein!\n\nSource: Income-tax Department (incometax.gov.in). Sirf jaankari ke liye.\n\n#AdvanceTax #IncomeTax #TaxPlanning #Rohini #Pitampura #Gurugram #Delhi #CharteredAccountant #DelhiBusiness #TaxTips",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "INCOME TAX ALERT",
+      "kicker": "15 DECEMBER DEADLINE",
+      "title": "Tax saal ke *end mein* dena zaroori hai ya abhi?",
+      "sub": "Advance Tax ki 3rd installment se judi zaroori baatein",
+      "chips": [
+        [
+          "📅",
+          "Due: 15 Dec"
+        ],
+        [
+          "⚠️",
+          "75% Tax Target"
+        ],
+        [
+          "📉",
+          "Save Interest"
+        ]
+      ],
+      "badge_icon": "⏳",
+      "badge_small": "Installment 3",
+      "badge_big": "75% by 15 Dec"
+    },
+    {
+      "type": "text",
+      "tag": "OFFICE SE EK KISSA",
+      "title": "Ek Aam Galatfahami Aur Asal Niyam",
+      "paras": [
+        "Kal ek consultant aaye aur bole: 'Tax toh July mein ITR file karte waqt denge na?'",
+        "Haqeeqat yeh hai ki agar net tax liability ₹10,000 se zyada hai, toh saal ke dauran hi advance tax bharna padta hai.",
+        "15 December tak kul tax ka 75% jama hona zaroori hai, warna Section 234C ka interest lagta hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "SLAB VS PERCENTAGE",
+      "title": "Advance Tax: Kitna Aur Kab Tak?",
+      "cards": [
+        {
+          "label": "15 September (Q2)",
+          "what": "Pichhli installment",
+          "limit_small": "Cumulative Target",
+          "limit_big": "45% of Tax",
+          "pay_small": "Status",
+          "pay_big": "Passed"
+        },
+        {
+          "label": "15 December (Q3)",
+          "what": "Current installment",
+          "limit_small": "Cumulative Target",
+          "limit_big": "75% of Tax",
+          "pay_small": "Deadline",
+          "pay_big": "15 Dec 2026"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "CHECKLIST",
+      "title": "Kisko Dhyan Rakhna Zaroori Hai?",
+      "items": [
+        "Net tax liability TDS katne ke baad ₹10,000 se zyada ho.",
+        "Freelancers, traders aur corporates sabhi par yeh rule laagu hai.",
+        "Resident senior citizens bina business income ke exempt hain.",
+        "Presumptive tax (44AD/44ADA) waalon ke liye 15 March single due date hai."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SAVINGS ALERT",
+      "title": "Interest Se Kaise Bachein?",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne FY 2026-27 ke liye apni advance tax calculation complete kar li hai?",
+      "source": "Source: Income-tax Department (incometax.gov.in). Sirf jaankari ke liye."
+    }
+  ]
+}
