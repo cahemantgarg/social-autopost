@@ -90,6 +90,11 @@ def ethics_problems(content):
     return sorted(found)
 
 
+def _done(v):
+    """True only for a real post (a dry run must not block the real post)."""
+    return bool(v) and v != "DRY_RUN"
+
+
 def build_prompt(history):
     recent = [f"- {h['date']}: {h['topic']}" for h in history[-30:]] or ["- (none yet)"]
     heads = news.headlines() or ["- (headline feed unavailable — search the web yourself)"]
@@ -100,7 +105,7 @@ def build_prompt(history):
 
 def generate():
     history = load_history()
-    if any(h["date"] == TODAY.isoformat() and h.get("linkedin") and h.get("instagram") for h in history):
+    if any(h["date"] == TODAY.isoformat() and _done(h.get("linkedin")) and _done(h.get("instagram")) for h in history):
         print("Already posted today on both platforms; nothing to do.")
         return
     prompt = build_prompt(history)
@@ -150,7 +155,7 @@ def publish():
     dry = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
     report, errors = [f"📌 Aaj ka topic: {content['topic']}\n({content.get('why_trending', '')})"], []
 
-    if not entry.get("linkedin"):
+    if not _done(entry.get("linkedin")):
         try:
             if dry:
                 entry["linkedin"] = "DRY_RUN"
@@ -161,7 +166,7 @@ def publish():
         except Exception as e:
             errors.append(redact(f"❌ LinkedIn fail: {e}"))
 
-    if not entry.get("instagram"):
+    if not _done(entry.get("instagram")):
         try:
             repo = os.environ["GITHUB_REPOSITORY"]
             branch = os.environ.get("GITHUB_REF_NAME", "main")
@@ -176,7 +181,8 @@ def publish():
         except Exception as e:
             errors.append(redact(f"❌ Instagram fail: {e}"))
 
-    save_history(history)
+    if not dry:  # a dry run never marks the day as posted
+        save_history(history)
     report += errors
     report.append("\n--- LinkedIn post ---\n" + content["linkedin_post"])
     if errors:
