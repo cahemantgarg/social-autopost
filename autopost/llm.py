@@ -1,0 +1,76 @@
+"""AI provider (no Claude needed).
+
+Default: Google Gemini with Google Search grounding (free tier is enough
+for one post a day).  Optional: OpenAI with web search.
+Choose with env AI_PROVIDER = gemini | openai.
+"""
+import json
+import os
+import re
+import time
+
+import requests
+
+from .safety import redact
+
+
+def _gemini(prompt: str) -> str:
+    key = os.environ["GEMINI_API_KEY"]
+    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "tools": [{"google_search": {}}],
+        "generationConfig": {"temperature": 0.6},
+    }
+    r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=300)
+    r.raise_for_status()
+    data = r.json()
+    parts = data["candidates"][0]["content"]["parts"]
+    return "".join(p.get("text", "") for p in parts)
+
+
+def _openai(prompt: str) -> str:
+    key = os.environ["OPENAI_API_KEY"]
+    model = os.environ.get("OPENAI_MODEL", "gpt-4.1")
+    r = requests.post(
+        "https://api.openai.com/v1/responses",
+        headers={"Authorization": f"Bearer {key}"},
+        json={"model": model, "tools": [{"type": "web_search"}], "input": prompt},
+        timeout=300,
+    )
+    r.raise_for_status()
+    out = []
+    for item in r.json().get("output", []):
+        if item.get("type") == "message":
+            for c in item.get("content", []):
+                if c.get("type") == "output_text":
+                    out.append(c["text"])
+    return "".join(out)
+
+
+def ask(prompt: str) -> str:
+    provider = os.environ.get("AI_PROVIDER", "gemini").lower()
+    fn = {"gemini": _gemini, "openai": _openai}[provider]
+    last = None
+    for attempt in range(3):
+        try:
+            return fn(prompt)
+        except Exception as e:  # network hiccup / rate limit
+            last = e
+            time.sleep(20 * (attempt + 1))
+    raise RuntimeError(redact(f"AI call failed: {last}"))
+
+
+def ask_json(prompt: str) -> dict:
+    """Ask and parse the JSON object in the reply (tolerates ```json fences)."""
+    for _ in range(2):
+        text = ask(prompt)
+        m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.S) or re.search(r"(\{.*\})", text, re.S)
+        if m:
+            try:
+                return json.loads(m.group(1))
+            except json.JSONDecodeError:
+                pass
+        prompt += "\n\nIMPORTANT: Your last reply was not valid JSON. Reply with ONE valid JSON object only."
+    raise ValueError("AI did not return valid JSON:\n" + redact(text[:2000]))
