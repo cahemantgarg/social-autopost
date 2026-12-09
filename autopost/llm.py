@@ -20,10 +20,20 @@ def _gemini(prompt: str) -> str:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "tools": [{"google_search": {}}],
         "generationConfig": {"temperature": 0.6},
     }
+    # Google Search grounding: GEMINI_SEARCH = auto (default) | on | off.
+    # Free-tier keys get 0 grounding quota on Gemini 3+ models (HTTP 429), so in
+    # "auto" mode we retry the same request without search; the prompt already
+    # contains today's Google News headlines.
+    mode = os.environ.get("GEMINI_SEARCH", "auto").lower()
+    if mode != "off":
+        body["tools"] = [{"google_search": {}}]
     r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=300)
+    if r.status_code == 429 and mode == "auto":
+        print("Gemini: search grounding not available on this key, retrying without search.")
+        body.pop("tools", None)
+        r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=300)
     r.raise_for_status()
     data = r.json()
     parts = data["candidates"][0]["content"]["parts"]
