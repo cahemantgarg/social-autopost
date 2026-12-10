@@ -14,9 +14,31 @@ import requests
 from .safety import redact
 
 
+def _gemini_models():
+    """Main model first, then backups (GEMINI_FALLBACKS, comma separated) used
+    when the main model is overloaded (503), over quota (429) or retired (404)."""
+    main = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
+    extra = os.environ.get("GEMINI_FALLBACKS") or "gemini-3.5-flash-lite"
+    models = [main] + [m.strip() for m in extra.split(",") if m.strip()]
+    return list(dict.fromkeys(models))
+
+
 def _gemini(prompt: str) -> str:
+    last = None
+    for model in _gemini_models():
+        try:
+            return _gemini_one(prompt, model)
+        except requests.HTTPError as e:
+            code = e.response.status_code if e.response is not None else 0
+            if code not in (404, 429, 500, 503):
+                raise
+            print(f"Gemini: {model} gave HTTP {code}, trying the next model.")
+            last = e
+    raise last
+
+
+def _gemini_one(prompt: str, model: str) -> str:
     key = os.environ["GEMINI_API_KEY"]
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
