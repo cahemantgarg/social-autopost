@@ -1,88 +1,86 @@
 {
-  "topic": "GST Portal Expands Business Activity Classification for Co-working Spaces and Gyms",
-  "why_trending": "GSTN has officially expanded the business activity classification on the GST portal to specifically include Co-working Spaces and Health & Fitness Clubs in Form GST REG-01.",
+  "topic": "GST e-Invoicing for RCM Self-Invoices",
+  "why_trending": "CBIC rule update making e-invoicing mandatory for Reverse Charge Mechanism (RCM) self-invoices starting 1 January 2027.",
   "sources": [
-    "https://www.gst.gov.in",
-    "https://taxguru.in"
+    "https://taxguru.in/goods-and-service-tax/gst-e-invoicing-for-rcm-self-invoices-from-1-january-2027-applicability-and-compliance.html"
   ],
-  "linkedin_post": "Aaj ek client mere office aaye. Rohini me ek fitness studio aur Gurugram me ek naya co-working desk space shuru karne ki taiyari kar rahe the.\n\nUnki sabse badi chinta GST registration ko lekar thi: \"Form REG-01 me Nature of Business Activity kya select karein? Pehle exact option na hone se tax officers clarification notices (REG-03) bhej dete the.\"\n\nMaine unhe bataya ki GSTN ne portal par business activity dropdown ko expand kar diya hai. Ab yeh confusion door ho chuki hai.\n\nKey updates jo business owners aur startups ko note karni chahiye:\n\n✔️ Specific Options Added: GST portal par ab \"Co-working Spaces\" aur \"Health & Fitness Clubs\" ko specific business activity ke roop me shamil kar diya gaya hai.\n✔️ No More Generic Tags: Pehle applicants ko majbooran generic 'Services' ya 'Others' chunna padta tha, jisse department queries aur inspection ka risk badhta tha.\n✔️ Smoother Processing: Activity clearly define hone se registration approval me verification queries kam aayengi.\n✔️ Easy Amendment: Agar aapka business pehle se registered hai aur generic category dali hui thi, toh portal par non-core amendment ke zariye ise update kiya ja sakta hai.\n\nSahi activity mapping future departmental audits aur mismatch queries se bachati hai.\n\nKya aapne apna GST registration certificate check kiya hai ki usme primary activity correctly updated hai? Apne vichaar comments me batayein.\n\n#Rohini #Pitampura #Gurugram #DelhiBusiness #GST #GSTRegistration #CharteredAccountant #TaxCompliance",
-  "instagram_caption": "Aaj ek client mere office aaye aur unka sawaal tha: \"Gym ya Co-working business ke liye GST apply karte waqt konsi activity chunein?\" 🏢🏋️\n\nPehle GST registration ke waqt exact option na hone se applicants ko generic category chunni padti thi, jispar department aksar clarifications (REG-03) raise karta tha.\n\nGST portal ne ab is problem ko solve karte hue business classification ko expand kiya hai:\n\n✔️ \"Co-working Spaces\" ab alag category ke roop me portal par live hai.\n✔️ \"Health & Fitness Clubs\" (Gyms/Studios) ko bhi specific activity ka vikalp mila hai.\n✔️ Clear classification se new registration approvals me unnecessary delay kam honge.\n✔️ Existing businesses bhi portal par non-core amendment ke zariye ise update kar sakte hain.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapke GST registration certificate par business activity sahi updated hai?\n\nSource: GSTN Portal Functionality Advisory. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GST #GSTRegistration #SmallBusinessDelhi #TaxCompliance #CharteredAccountant",
+  "linkedin_post": "Aaj ek client mere Rohini office mein aaye aur puche ki unhe unreg suppliers se purchases par self-invoice ke liye e-invoice banana padega ya nahi.\n\nYeh sawaal aajkal kai traders aur business owners ke mann mein aa raha hai kyunki naye rules aane waale hain.\n\n✔️ 1 January 2027 se RCM self-invoices ke liye e-invoicing applicable hone wali hai.\n✔️ Yeh un transactions par lagta hai jahan aap unregistered suppliers se goods ya services lete hain.\n✔️ Isme portal par Invoice Reference Number (IRN) generate karna zaroori hoga.\n✔️ Time par compliance na karne se ITC (Input Tax Credit) claim karne mein dikkat aa sakti hai.\n\nAapke business mein kitne RCM transactions monthly hote hain aur kya aapne iski taiyari shuru ki hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #GST #GSTUpdate #CharteredAccountant #BusinessCompliance",
+  "instagram_caption": "Aaj ek client mere office aaye aur puche ki unhe unregistered suppliers se hone wale purchases ke liye RCM self-invoice par e-invoicing kaise karni hogi. \n\nJab aap unregistered dealer se maal kharidte hain, toh Reverse Charge Mechanism (RCM) ke antargat aapko self-invoice banana padta hai. Ab is process mein naye badlaav aane wale hain.\n\n✔️ 1 January 2027 se RCM self-invoices par e-invoicing zaroori ho rahi hai.\n✔️ Portal par IRN (Invoice Reference Number) generate karna hoga.\n✔️ Unregistered suppliers ka data sahi maintain rakhna ab aur zaroori hai.\n✔️ Sahi time par compliance se ITC claim karne mein koi rukawat nahi aayegi.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nAapke business mein kya unregistered suppliers se kharidari hoti hai?\n\nSource: TaxGuru / CBIC Updates. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GSTUpdate #BusinessTips #GSTCompliance #TaxUpdates #CharteredAccountant #SmallBusinessIndia",
   "slides": [
     {
       "type": "cover",
-      "tag": "GST REGISTRATION UPDATE",
-      "kicker": "Portal Par Nayi Categories",
-      "title": "Co-Working & Gyms Ko Mila *Naya Option*?",
-      "sub": "GST registration form REG-01 me important update",
+      "tag": "CLIENT CASE STUDY",
+      "kicker": "RCM Self-Invoices",
+      "title": "Kya *RCM* Par E-Invoice Zaroori Ho Raha Hai?",
+      "sub": "Aaj ek client ke sawaal par ek zaroori update",
       "chips": [
         [
           "🏢",
-          "Co-Working Spaces"
+          "Rohini Office"
         ],
         [
-          "🏋️",
-          "Fitness Clubs"
+          "📅",
+          "1 Jan 2027"
         ],
         [
-          "⚡",
-          "Fewer Queries"
+          "📊",
+          "GST Rule"
         ]
       ],
-      "badge_icon": "📌",
-      "badge_small": "GST Portal",
-      "badge_big": "Now Live"
+      "badge_icon": "⚠️",
+      "badge_small": "Effective Date",
+      "badge_big": "01 JAN 2027"
     },
     {
       "type": "text",
-      "tag": "CLIENT STORY",
-      "title": "Office Me Aayi Yeh Real Query",
+      "tag": "SITUATION",
+      "title": "Aaj Office Mein Kya Charcha Hui?",
       "paras": [
-        "Ek client Rohini me gym aur Gurugram me co-working space setup kar rahe the.",
-        "Unhe dar tha ki GST registration me exact category na hone par officer query aa jayegi.",
-        "GSTN ne ab dono sectors ko specific dropdown categories me add kar diya hai."
+        "Aaj ek local business owner mere office aaye aur puche ki unhe unreg suppliers ke kharide hue maal par self-invoice kaise generate karna hoga.",
+        "Aam taur par log B2B invoices par dhyan dete hain, lekin RCM transactions aur self-invoicing par bhi ab strict rules aane wale hain."
       ]
     },
     {
       "type": "compare",
-      "tag": "OLD VS NEW",
-      "title": "GST Portal Par Kya Badla?",
+      "tag": "COMPARISON",
+      "title": "Regular B2B vs RCM Self-Invoice",
       "cards": [
         {
-          "label": "Pehle Ka System",
-          "what": "Generic 'Others' ya 'Services' select karna padta tha",
-          "limit_small": "Clarification Risk",
-          "limit_big": "Frequent REG-03",
-          "pay_small": "Approval Speed",
-          "pay_big": "Often Delayed"
+          "label": "Regular B2B Invoice",
+          "what": "Issued by registered supplier for normal sales",
+          "limit_small": "B2B Sales",
+          "limit_big": "Standard e-Way",
+          "pay_small": "Supplier portal",
+          "pay_big": "Normal ITC"
         },
         {
-          "label": "Naya System",
-          "what": "Dedicated Co-working aur Health & Fitness Club options",
-          "limit_small": "Clarification Risk",
-          "limit_big": "Very Low",
-          "pay_small": "Approval Speed",
-          "pay_big": "Faster Process"
+          "label": "RCM Self-Invoice",
+          "what": "Issued by buyer for unregistered purchases",
+          "limit_small": "Unreg Vendor",
+          "limit_big": "From Jan 2027",
+          "pay_small": "Buyer portal",
+          "pay_big": "Mandatory IRN"
         }
       ]
     },
     {
       "type": "checklist",
-      "tag": "ACTION POINTS",
-      "title": "Business Owners Yeh Dhyan Rakhein",
+      "tag": "COMPLIANCE",
+      "title": "Zaroori Baatein Jo Aapko Pata Honi Chahiye",
       "items": [
-        "Naye applicants REG-01 me exact category hi select karein.",
-        "Generic 'Others' select karne se bachein taaki inquiry na aaye.",
-        "Existing registered units non-core amendment se portal par update karein.",
-        "Rent agreement aur business address documents activity se align rakhein."
+        "1 January 2027 se RCM self-invoices par e-invoicing lagu hogi.",
+        "Unregistered suppliers se purchases par IRN generate karna padega.",
+        "Sahi accounting se Input Tax Credit (ITC) milne mein aasani hogi.",
+        "Apne accounting software ko time par update karein."
       ]
     },
     {
       "type": "closing",
       "tag": "SUMMARY",
-      "title": "Sahi Category, Smooth Compliance",
-      "q_small": "Aapse sawaal",
-      "question": "Kya aapke GST registration certificate par business activity sahi updated hai?",
-      "source": "Source: GSTN Portal Functionality Advisory. Sirf jaankari ke liye."
+      "title": "Samajhdari Se Taiyari Karein",
+      "q_small": "Aapse Sawaal",
+      "question": "Kya aapka business unreg suppliers se deal karta hai?",
+      "source": "Source: TaxGuru / CBIC Updates. Sirf jaankari ke liye."
     }
   ]
 }
