@@ -1,0 +1,88 @@
+{
+  "topic": "Belated and Revised ITR Deadline: 31 December Myths vs Facts",
+  "why_trending": "December 31 is the statutory deadline to file belated ITR or revise already-filed returns for AY 2026-27, and common misconceptions lead taxpayers to miss this final window.",
+  "sources": [
+    "https://incometaxindia.gov.in",
+    "https://www.incometax.gov.in"
+  ],
+  "linkedin_post": "Kya July nikalte hi ITR file karne ka mauka khatam ho jata hai?\n\nDelhi-NCR ke kayi traders aur salaried professionals ye maankar baith jaate hain ki deadline nikal gayi toh ab agle saal dekhenge. Yeh ek bada myth hai!\n\nMyth vs Fact: Belated & Revised ITR (AY 2026-27):\n\n✔️ Myth 1: July ke baad FY 2025-26 ka return file nahi ho sakta.\nFact: Aap 31 December 2026 tak Belated ITR file kar sakte hain (with applicable late fee).\n\n✔️ Myth 2: Pehle bhare ITR me galti hui toh ab sidha notice aayega.\nFact: Agar aapse koi income ya deduction chhoot gayi thi, toh 31 December 2026 tak bina extra penalty ke Revised ITR bhara ja sakta hai.\n\n✔️ Myth 3: Belated return me sabhi benefits same rehte hain.\nFact: Belated return me business loss aur capital loss carry forward karne ka benefit chhoot jata hai (house property loss ko chhodkar).\n\n✔️ Late Fee Rules: Agar total income ₹5 lakh se kam hai, toh maximum fee ₹1,000 hai. Basic exemption limit ke andar income ho toh zero late fee lagti hai.\n\n31 December 2026 ke baad regular ITR portal window band ho jayegi.\n\nKya aapka ya aapke business ka AY 2026-27 return successfully verify ho chuka hai?\n\n#IncomeTax #ITRFiling #TaxCompliance #BelatedITR #Rohini #Pitampura #DelhiBusiness #Gurugram #CharteredAccountant",
+  "instagram_caption": "ITR ki deadline miss ho gayi toh kya ab return file nahi ho sakta? ❌\n\nBahut log sochte hain ki July nikalne ke baad portal band ho jata hai ya galti sudharne ka koi rasta nahi bachta. Sach ye hai ki 31 December 2026 aakhiri mauka hai!\n\nZaroori baatein dhyan rakhein:\n✔️ 31 December 2026 tak Belated ITR file kiya ja sakta hai.\n✔️ Purane return ki galti theek karne ke liye bina penalty Revised ITR file karein.\n✔️ ₹5 lakh tak taxable income par maximum late fee sirf ₹1,000 hai.\n✔️ Belated return me trading ya capital losses carry forward nahi hote.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne apna AY 2026-27 ka return file ya revise kar liya hai?\n\nSource: Income-tax Department Guidelines. Sirf jaankari ke liye.\n\n#IncomeTax #ITRFiling #BelatedITR #TaxDeadlines #Rohini #Pitampura #Delhi #Gurugram #DelhiBusiness #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "TAX MYTH BUSTER",
+      "kicker": "AY 2026-27 COMPLIANCE",
+      "title": "ITR miss ho gaya toh *kya ab nahi* bharega?",
+      "sub": "31 December 2026 se pehle jaaniye ye 3 zaroori sach.",
+      "chips": [
+        [
+          "🗓️",
+          "Deadline 31 Dec"
+        ],
+        [
+          "⚠️",
+          "Late Fee Rules"
+        ],
+        [
+          "🔄",
+          "Revision Window"
+        ]
+      ],
+      "badge_icon": "⏳",
+      "badge_small": "Last Date",
+      "badge_big": "31 Dec 2026"
+    },
+    {
+      "type": "text",
+      "tag": "MYTH VS FACT",
+      "title": "July gaya toh tax return bhool jayein?",
+      "paras": [
+        "**Myth:** Original due date nikal gayi toh ab FY 2025-26 ka ITR file nahi ho sakta.",
+        "**Fact:** Taxpayers **31 December 2026** tak Belated Return file kar sakte hain.",
+        "Tax banta ho toh interest aur nominal late fee ke sath return accept hota hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "BELATED VS REVISED",
+      "title": "Dono me kya bada fark hai?",
+      "cards": [
+        {
+          "label": "Belated Return",
+          "what": "Pehle return file hi nahi kiya tha",
+          "limit_small": "Late Fee",
+          "limit_big": "Up to ₹5,000",
+          "pay_small": "Loss Carry Forward",
+          "pay_big": "Not Allowed*"
+        },
+        {
+          "label": "Revised Return",
+          "what": "Pehle wale return ki galti sudharni hai",
+          "limit_small": "Late Fee",
+          "limit_big": "₹0 (No Penalty)",
+          "pay_small": "Loss Carry Forward",
+          "pay_big": "Allowed"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "KEY PROVISIONS",
+      "title": "31 December se pehle dhyan rakhein",
+      "items": [
+        "**Total income** ₹5 lakh tak ho toh late fee maximum ₹1,000 hai.",
+        "Basic exemption se kam income par **koi late fee nahi** lagti.",
+        "Business aur capital losses belated return me **carry forward nahi** hote.",
+        "Chhooti aamdani ya galat deductions **Revised Return** se rectify karein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "TAX AWARENESS",
+      "title": "Samay par compliance zaroori hai",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapka AY 2026-27 ka ITR successfully e-verify ho chuka hai?",
+      "source": "Source: Income-tax Department Guidelines. Sirf jaankari ke liye."
+    }
+  ]
+}
