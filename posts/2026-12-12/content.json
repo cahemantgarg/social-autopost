@@ -1,0 +1,87 @@
+{
+  "topic": "GST e-Invoicing for RCM Self-Invoices from 1 January 2027",
+  "why_trending": "GSTN guidance and tax updates highlight the upcoming 1 January 2027 mandate requiring e-invoicing on RCM self-invoices for eligible businesses.",
+  "sources": [
+    "https://taxguru.in/goods-and-service-tax/gst-e-invoicing-rcm-self-invoices-1-january-2027-applicability-compliance.html",
+    "https://www.cbic.gov.in"
+  ],
+  "linkedin_post": "Is hafte kya badla? Agar aapka business e-Invoicing ke daayre mein aata hai, toh yeh GST update aapke accounts team ke liye behad zaroori hai.\n\n1 January 2027 se RCM (Reverse Charge Mechanism) self-invoices par bhi e-Invoicing laagu hone ja rahi hai. Ab tak businesses mukhya roop se outward B2B invoices par IRN generate karte the, lekin ab inward RCM supplies par bhi yahi vyavastha chalegi.\n\nIs naye badlav ke mukhya bindu:\n\n✔️ Kisko laagu: Jin businesses ka aggregate turnover ₹5 Crore se zyada hai aur jin par e-Invoicing mandatory hai.\n✔️ Kya badla: Section 31(3)(f) ke tehat banne wale RCM self-invoices (jaise unregistered vendor se khareed ya specific RCM services) ka bhi IRP portal se IRN lena hoga.\n✔️ Software setup: Apne accounting ERP software mein RCM self-invoice configuration 1 January se pehle check kar lein.\n✔️ Reconciliation: RCM tax liability aur Input Tax Credit ke matching mein ab invoice-level tracking aur strict ho jayegi.\n\nKya aapki accounts team ne 1 January 2027 ke liye RCM e-Invoicing software setup shuru kar diya hai? Comments mein batayein.\n\n#GST #eInvoicing #RCM #GSTUpdate #Rohini #Pitampura #DelhiBusiness #Gurugram #CharteredAccountant",
+  "instagram_caption": "Is hafte GST compliance mein ek bada badlav samne aaya hai! ⚠️\n\nAgar aapka business e-Invoicing ke daayre mein aata hai, toh 1 January 2027 se RCM self-invoices ke niyam badalne wale hain.\n\n✔️ 1 January 2027 se RCM self-invoices par bhi IRP portal se IRN generate karna mandatory hoga.\n✔️ Yeh niyam un sabhi businesses par laagu hai jinka turnover ₹5 Crore se adhik hai.\n✔️ Unregistered vendors se li gayi inward supplies (Section 31(3)(f)) par banne wale self-invoice ab e-invoice banenge.\n✔️ ITC claim aur tax liability ke clear record ke liye accounting software update karna zaroori hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapki accounts team ne 1 January 2027 ke liye RCM e-Invoicing software setup shuru kar diya hai? Comments mein batayein.\n\nSource: GSTN / CBIC Advisory. Sirf jaankari ke liye.\n\n#GST #eInvoicing #RCM #GSTUpdate #DelhiBusiness #Gurugram #Rohini #Pitampura #CharteredAccountant #TaxCompliance",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "IS HAFTE KYA BADLA",
+      "kicker": "GST COMPLIANCE UPDATE",
+      "title": "RCM par bhi ab *e-Invoicing* zaroori?",
+      "sub": "1 January 2027 se badal rahe hain self-invoice ke niyam",
+      "chips": [
+        [
+          "🔄",
+          "RCM Invoices"
+        ],
+        [
+          "⚡",
+          "IRN Generation"
+        ],
+        [
+          "🏢",
+          "Turnover > ₹5 Cr"
+        ]
+      ],
+      "badge_icon": "📅",
+      "badge_small": "Laagu hoga",
+      "badge_big": "1 Jan 2027"
+    },
+    {
+      "type": "text",
+      "tag": "UPDATE KYA HAI?",
+      "title": "Inward RCM par naya niyam",
+      "paras": [
+        "Ab tak businesses mukhya roop se outward B2B sales par IRP se IRN generate karte the.",
+        "1 January 2027 se RCM ke tehat banne wale self-invoices par bhi e-Invoicing mandatory ho rahi hai.",
+        "Yeh niyam un sabhi registered businesses par laagu hoga jinka turnover ₹5 Crore se zyada hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "PEHLE VS AB",
+      "title": "RCM Self-Invoice mein kya badla?",
+      "cards": [
+        {
+          "label": "Pehle ka niyam",
+          "what": "Internal Self-Invoice",
+          "limit_small": "IRN zaroori",
+          "limit_big": "Nahi tha",
+          "pay_small": "Portal reporting",
+          "pay_big": "Direct GSTR-3B"
+        },
+        {
+          "label": "1 Jan 2027 se",
+          "what": "IRP Generated IRN",
+          "limit_small": "IRN zaroori",
+          "limit_big": "Mandatory",
+          "pay_small": "Portal reporting",
+          "pay_big": "Via e-Invoice IRP"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION PLAN",
+      "title": "Year-end se pehle 3 zaroori kaam",
+      "items": [
+        "Apne accounting ERP software mein RCM self-invoice e-invoice feature activate karein.",
+        "GTA aur unregistered vendor payments ki list aur RCM applicability verify karein.",
+        "Accounts team ko IRP portal par self-invoice IRN generation ki training dein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "AWARENESS",
+      "title": "Compliance mein rahein aage",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke ERP mein RCM e-Invoicing setup ready hai?",
+      "source": "Source: GSTN & CBIC Guidelines. Sirf jaankari ke liye."
+    }
+  ]
+}
