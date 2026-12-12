@@ -44,8 +44,27 @@ def _wait(container_id):
     raise RuntimeError("Instagram container not ready in time")
 
 
+def _ig_user_id():
+    """Instagram account ID linked to the Facebook Page whose token we hold.
+    Found automatically (so a wrong IG_USER_ID secret can't break posting);
+    IG_USER_ID is only used if the lookup fails."""
+    try:
+        me = _call("GET", "me", fields="instagram_business_account")
+        found = (me.get("instagram_business_account") or {}).get("id")
+        if found:
+            return found
+        print("Instagram: is Page token se koi Instagram account linked nahi mila.")
+    except Exception as e:
+        print(f"Instagram: account lookup failed ({e}).")
+    ig = os.environ.get("IG_USER_ID", "").strip()
+    if not ig:
+        raise RuntimeError("Instagram account not found: link Instagram to the Facebook Page "
+                           "and use that Page's access token in IG_ACCESS_TOKEN.")
+    return ig
+
+
 def post_carousel(image_urls, caption):
-    ig = os.environ["IG_USER_ID"]
+    ig = _ig_user_id()
     children = []
     for url in image_urls:
         c = _call("POST", f"{ig}/media", image_url=url, is_carousel_item="true")

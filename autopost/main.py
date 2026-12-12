@@ -108,6 +108,12 @@ def generate():
     if any(h["date"] == TODAY.isoformat() and _done(h.get("linkedin")) and _done(h.get("instagram")) for h in history):
         print("Already posted today on both platforms; nothing to do.")
         return
+    if (DAY_DIR / "content.json").exists() and any(
+            h["date"] == TODAY.isoformat() and (_done(h.get("linkedin")) or _done(h.get("instagram")))
+            for h in history):
+        # One platform already got today's post: reuse the same content so both match.
+        print("Today's post is already out on one platform; reusing the same content for the other.")
+        return
     prompt = build_prompt(history)
     content = llm.ask_json(prompt)
 
