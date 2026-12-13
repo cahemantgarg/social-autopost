@@ -67,7 +67,55 @@ def rich(s):
     return re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
 
 
+def _txt(x):
+    """Any AI value (str/number/list/dict/None) -> plain string."""
+    if x is None:
+        return ""
+    if isinstance(x, dict):
+        return " ".join(_txt(v) for v in x.values())
+    if isinstance(x, (list, tuple)):
+        return " ".join(_txt(v) for v in x)
+    return str(x)
+
+
+def _chip(c):
+    """Chip may come as [emoji, label], {"icon"/"emoji": .., "label"/"text": ..}, or "emoji label"."""
+    if isinstance(c, dict):
+        e = c.get("emoji") or c.get("icon") or c.get("e") or ""
+        l = c.get("label") or c.get("text") or c.get("l") or ""
+        if not (e or l):
+            vals = [_txt(v) for v in c.values()]
+            e, l = (vals + ["", ""])[:2]
+        return _txt(e), _txt(l)
+    if isinstance(c, (list, tuple)):
+        vals = [_txt(v) for v in c] + ["", ""]
+        return vals[0], vals[1]
+    s = _txt(c).strip()
+    parts = s.split(" ", 1)
+    return (parts[0], parts[1]) if len(parts) == 2 and not parts[0].isalnum() else ("•", s)
+
+
+class _Slide(dict):
+    """Missing keys read as "" so a slightly different AI JSON never crashes rendering."""
+    def __missing__(self, key):
+        return ""
+
+
+def _list(x):
+    if isinstance(x, list):
+        return x
+    return [x] if x else []
+
+
 def _body(sl, i, n, handle):
+    sl = _Slide(sl)
+    sl["chips"] = [_chip(c) for c in _list(sl.get("chips"))]
+    sl["paras"] = [_txt(p) for p in _list(sl.get("paras"))]
+    sl["items"] = [_txt(p) for p in _list(sl.get("items"))]
+    sl["cards"] = [_Slide(c) if isinstance(c, dict) else _Slide(what=_txt(c)) for c in _list(sl.get("cards"))]
+    for k in list(sl):
+        if k not in ("chips", "paras", "items", "cards", "type"):
+            sl[k] = _txt(sl[k])
     t = sl["type"]
     if t == "cover":
         chips = "".join(
