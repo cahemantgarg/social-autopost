@@ -3,5 +3,7 @@
   "FIRM": "H G M R & Associates",
   "LOCATIONS": "Rohini (Delhi) and Gurugram",
   "TARGET_AREAS": "Rohini, Pitampura, wider Delhi and Gurugram",
-  "IG_HANDLE": "applygstregistration"
+  "IG_HANDLE": "applygstregistration",
+  "QUEUE_DAYS": 7,
+  "LINKEDIN_TOKEN_SET_ON": "2026-12-10"
 }
