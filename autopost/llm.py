@@ -96,7 +96,7 @@ def ask(prompt: str) -> str:
 
 def ask_json(prompt: str) -> dict:
     """Ask and parse the JSON object in the reply (tolerates ```json fences)."""
-    for _ in range(2):
+    for _ in range(3):
         text = ask(prompt)
         m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.S) or re.search(r"(\{.*\})", text, re.S)
         if m:

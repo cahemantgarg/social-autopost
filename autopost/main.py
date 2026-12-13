@@ -288,7 +288,7 @@ def plan(days=None):
         msg = "Queue pehle se poori thi, kuch naya nahi banana pada."
     if failed:
         msg += " | Nahi ban payi: " + "; ".join(failed)
-    set_status("plan", not failed, msg)
+    set_status("plan", bool(made) or not failed, msg)  # partial success is fine: next run fills the gap
     if failed and not made:
         raise SystemExit(msg)
 
