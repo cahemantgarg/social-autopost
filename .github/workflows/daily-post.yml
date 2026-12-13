@@ -23,6 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
+      PYTHONUNBUFFERED: "1"   # live logs
       AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
       GEMINI_FALLBACKS: ${{ vars.GEMINI_FALLBACKS || 'gemini-3.5-flash-lite' }}
