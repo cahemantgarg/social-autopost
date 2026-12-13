@@ -1,0 +1,80 @@
+{
+  "topic": "GSTR-3B November 2026 Filing Due 20 December",
+  "why_trending": "With GSTR-2B generated on 14 December, businesses have until 20 December to file GSTR-3B, where GSTN's auto-calculated interest rules under Section 50 now apply strictly.",
+  "sources": [
+    "https://www.gst.gov.in",
+    "https://cbic.gov.in"
+  ],
+  "linkedin_post": "November 2026 ka GSTR-3B file karne ki aakhiri taareekh 20 December 2026 hai.\n\nAaj 14 December ko GSTR-2B portal par update ho chuka hai. Agar aap Rohini, Pitampura, Gurugram ya Delhi-NCR mein business chalate hain, toh return file karne se pehle ye baatein zaroor check karein:\n\n1. ITC Matching: Section 16(2)(aa) ke tehat wahi Input Tax Credit claim karein jo GSTR-2B mein reflect ho raha ho. Books ke unreflected ITC ko claim karne par portal mismatch notice bhej sakta hai.\n\n2. Auto-Calculated Interest: GST portal par Table 5.1 ab delayed cash liability par Section 50 ke mutabiq 18% p.a. interest automatically compute karta hai. Isliye 20 taareekh se pehle tax deposit karna behtar hai.\n\n3. RCM Liability: Goods transport (GTA), advocate fees ya registered security services par reverse charge liability cash ledger se pay karke same month mein ITC claim karein.\n\n4. Nil Return Reminder: Agar month mein koi sale ya purchase nahi thi, toh bhi late fee se bachne ke liye SMS ya portal se Nil GSTR-3B file karna anivarya hai.\n\nKya aapne November month ka purchase register apne GSTR-2B se match kar liya hai?\n\n#GST #GSTR3B #TaxCompliance #Rohini #Pitampura #DelhiBusiness #Gurugram #CharteredAccountant",
+  "instagram_caption": "November 2026 ka GSTR-3B file karne ke liye sirf kuch din bache hain! ⏳\n\n14 December ko GSTR-2B generate ho chuka hai, aur monthly filers ke liye aakhiri taareekh 20 December 2026 hai. Aakhiri din ke portal traffic aur interest se bachne ke liye in baaton ka dhyan rakhein:\n\n✔️ ITC sirf GSTR-2B ke mutabiq hi claim karein\n✔️ Net cash tax liability samay par pay karein taaki 18% p.a. interest na lage\n✔️ RCM tax cash mein bhar kar credit lein\n✔️ Business inactive ho toh bhi Nil return zaroor file karein\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapka GSTR-2B reconciliation complete ho gaya hai?\n\nSource: CBIC & GST Portal (gst.gov.in). Sirf jaankari ke liye.\n\n#GSTR3B #GSTUpdates #InputTaxCredit #Delhi #Gurugram #Rohini #Pitampura #BusinessCompliance #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "COMPLIANCE ALERT",
+      "kicker": "NOVEMBER 2026 RETURN",
+      "title": "GSTR-3B Deadline: *20 December* Tak Kya Karein?",
+      "sub": "GSTR-2B live ho chuka hai. Ye 3 galtiyan bilkul na karein.",
+      "chips": [
+        "📅 Due: 20 Dec",
+        "⚖️ ITC Matching",
+        "⚠️ 18% Interest"
+      ],
+      "badge_icon": "⚠️",
+      "badge_small": "Due Date",
+      "badge_big": "20 DEC 2026"
+    },
+    {
+      "type": "text",
+      "tag": "PORTAL UPDATE",
+      "title": "GSTR-2B Match Karna Kyun Zaroori Hai?",
+      "paras": [
+        "14 December ko November ka GSTR-2B portal par update ho chuka hai.",
+        "Section 16(2)(aa) ke mutabiq wahi ITC claim kiya ja sakta hai jo supplier ne apne GSTR-1 mein show kiya ho.",
+        "Excess ITC claim karne par portal automatic mismatch pop-up aur interest notice generate karta hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "DEADLINE COST",
+      "title": "Time Par Filing vs Late Filing",
+      "cards": [
+        {
+          "label": "Filing On/Before 20 Dec",
+          "what": "Clean compliance aur portal par zero penalty.",
+          "limit_small": "Late Fee",
+          "limit_big": "₹0",
+          "pay_small": "Interest (Sec 50)",
+          "pay_big": "0%"
+        },
+        {
+          "label": "Filing After 20 Dec",
+          "what": "Auto-calculated fee aur cash liability par byaj.",
+          "limit_small": "Late Fee (Per Day)",
+          "limit_big": "₹50 / day",
+          "pay_small": "Interest (Sec 50)",
+          "pay_big": "18% p.a."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "CHECKLIST",
+      "title": "Filing Se Pehle 4 Essential Steps",
+      "items": [
+        "Purchase register ko GSTR-2B se line-by-line match karein.",
+        "Ineligible ITC ko Table 4(B) mein mandatory reverse karein.",
+        "RCM liability cash ledger se clear karke ITC claim karein.",
+        "Challan 1-2 din pehle create karein taaki payment fail na ho."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SUMMARY",
+      "title": "Compliance Rakhein Tension-Free",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne November 2026 ka GSTR-2B reconciliation shuru kar diya hai?",
+      "source": "Source: CBIC & GST Portal (gst.gov.in). Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-14"
+}

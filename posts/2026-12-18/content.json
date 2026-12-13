@@ -1,0 +1,79 @@
+{
+  "topic": "TCS on Foreign Travel and LRS Remittances",
+  "why_trending": "December holiday travel and year-end remittances see taxpayers facing 5% to 20% TCS, leading to widespread confusion on whether TCS is an additional cost or refundable credit.",
+  "sources": [
+    "https://incometaxindia.gov.in",
+    "https://www.incometax.gov.in"
+  ],
+  "linkedin_post": "Holiday season mein foreign trip plan kar rahe hain ya overseas remittance bhej rahe hain? TCS ko lekar yeh 3 galatfehmiyan zaroor door karein:\n\nMyth 1: TCS ek extra tax ya kharcha hai jo wapas nahi milta.\nFact: TCS (Tax Collected at Source) koi additional expense nahi hai. Yeh aapka advance tax credit hai jo aapke Form 26AS aur AIS mein reflect hota hai. Aap isse apni total tax liability ke against adjust kar sakte hain ya ITR file karke pura refund claim kar sakte hain.\n\nMyth 2: Har foreign payment par flat 20% TCS lagta hai.\nFact: Overseas tour package par ₹7 lakh tak 5% TCS lagta hai, aur ₹7 lakh se upar 20%. Education ya medical remittance par ₹7 lakh tak zero TCS hai (education loan ke case mein ₹7 lakh ke upar sirf 0.5%).\n\nMyth 3: Salaried log TCS ka benefit sirf ITR filing ke waqt le sakte hain.\nFact: Salaried employees apne employer ko TCS credit disclose kar sakte hain, jisse har mahine katne wala salary TDS proportionate reduce ho jata hai.\n\nForeign travel book karte waqt kya aapne apna correct PAN provide kiya hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #IncomeTax #TCS #CharteredAccountant",
+  "instagram_caption": "Foreign tour package book kar rahe hain ya abroad paise bhej rahe hain? TCS ko lekar yeh misconceptions door karein! ✈️\n\nDecember holiday season mein foreign travel par travel operators 5% se 20% TCS collect karte hain. Jaaniye iske asali niyam:\n\n✔️ TCS koi extra kharcha nahi, advance tax credit hai.\n✔️ Tour packages par ₹7 lakh tak 5% aur uske baad 20% TCS lagta hai.\n✔️ Salaried log apne employer ko TCS dikhakar monthly TDS kam karwa sakte hain.\n✔️ Bacha hua amount ITR file karke poora refund mil jata hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapko TCS ka refund claim karne ka process clear hai?\n\nSource: Income Tax Department guidelines. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #IncomeTax #TCS #LRS #CharteredAccountant #TaxTips",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "TAX MYTH BUSTER",
+      "kicker": "Foreign Travel & LRS",
+      "title": "Foreign Trip par *TCS*: Extra kharcha ya Refund?",
+      "sub": "Year-end travel se pehle 3 zaroori tax sach jaan lijiye.",
+      "chips": [
+        "✈️ Travel TCS",
+        "💳 26AS Credit",
+        "💰 Full Refund"
+      ],
+      "badge_icon": "📊",
+      "badge_small": "Tour Package TCS",
+      "badge_big": "5% / 20%"
+    },
+    {
+      "type": "text",
+      "tag": "MYTH VS FACT",
+      "title": "Myth: TCS Ek Extra Tax Hai?",
+      "paras": [
+        "**Sach:** TCS (Tax Collected at Source) koi expense ya lost money nahi hai.",
+        "Yeh aapka advance tax hai jo income tax portal ke **AIS aur 26AS** mein credit ki tarah jama hota hai.",
+        "ITR filing ke dauran isse tax liability ke against adjust karein ya **poora refund** lein."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "RATES CHECK",
+      "title": "Overseas Tour Packages par TCS",
+      "cards": [
+        {
+          "label": "Up to ₹7 Lakh",
+          "what": "Per person per financial year package cost",
+          "limit_small": "Threshold",
+          "limit_big": "₹7,00,000",
+          "pay_small": "TCS Rate",
+          "pay_big": "5%"
+        },
+        {
+          "label": "Above ₹7 Lakh",
+          "what": "Amount exceeding ₹7 Lakh threshold",
+          "limit_small": "Threshold",
+          "limit_big": "> ₹7,00,000",
+          "pay_small": "TCS Rate",
+          "pay_big": "20%"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "SMART TIPS",
+      "title": "TCS Claim Karne ke 3 Golden Rules",
+      "items": [
+        "Travel booking ke waqt hamesha apna valid PAN share karein.",
+        "Salaried hain toh employer ko TCS intimation dekar monthly TDS reduce karein.",
+        "Booking invoice aur payment receipts ITR filing ke liye sambhaal kar rakhein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "KNOW YOUR TAX",
+      "title": "Apna Tax Credit Zaroor Track Karein",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne foreign travel ya remittance par kate TCS ka credit check kiya hai?",
+      "source": "Source: Income Tax Department guidelines. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-14"
+}

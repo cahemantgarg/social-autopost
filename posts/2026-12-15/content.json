@@ -1,0 +1,80 @@
+{
+  "topic": "GST Interest Auto-Population in GSTR-3B",
+  "why_trending": "GSTN's auto-calculation functionality in Table 5.1 for interest under Section 50 is catching traders off-guard on late tax payments.",
+  "sources": [
+    "https://www.gst.gov.in",
+    "https://cbic-gst.gov.in"
+  ],
+  "linkedin_post": "Kya aap bhi GSTR-3B late file karte waqt sirf late fee calculate karte hain?\n\nDelhi aur Gurugram ke bohot se traders aur shopkeepers ye maante hain ki agar 5-10 din return delay ho gaya, toh sirf nominal late fee lagegi. Asli jhatka agle mahine Table 5.1 me auto-populated interest dekh kar lagta hai!\n\nGST Portal ke Section 50 interest auto-calculation ke rules jaan lijiye:\n\n✔️ Net Cash Liability Par Lagta Hai: Section 50(1) ke proviso ke mutabik, interest sirf us tax par lagta hai jo Electronic Cash Ledger se pay hua ho, na ki poore gross tax par (ITC portion par interest nahi lagta).\n\n✔️ 18% Per Annum Rate: Delayed days ka interest 18% yearly ke hisaab se per-day calculate hota hai.\n\n✔️ Agle Return Me Auto-Fill: Current tax period ka delayed interest agle mahine ke GSTR-3B ke Table 5.1 me automatically display ho jata hai.\n\n✔️ Downward Editing Par Alert: Agar system-computed interest ko manually kam kiya jaye, toh portal use red flag karta hai aur difference tax scrutiny ka reason ban sakta hai.\n\nCash flow crunch me agar delay unavoidable ho, toh pehle cash ledger me tax deposit karke challan generate karna faydemand rehta hai ya nahi?\n\nApna practical experience comments me share karein.\n\n#GST #GSTR3B #DelhiBusiness #Gurugram #Rohini #Pitampura #Traders #CharteredAccountant",
+  "instagram_caption": "GSTR-3B delay hone par sirf late fee nahi, 18% interest bhi lagta hai! ⚠️\n\nDelhi-NCR ke retail aur wholesale traders aksar return filing delay hone par sirf ₹50 ya ₹20 per day late fee consider karte hain. Lekin GST portal par ab Section 50 ka interest automatically agle return me Table 5.1 me jud kar aata hai.\n\nTraders ke kaam ki 4 zaroori baatein:\n\n✔️ Interest sirf Electronic Cash Ledger se bhari gayi liability par lagta hai (ITC portion exempt hai).\n✔️ Interest rate 18% per annum hai, jo delay ke exact days par calculate hota hai.\n✔️ Portal ise auto-calculate karta hai agle mahine ke GSTR-3B ke Table 5.1 me.\n✔️ Manually interest kam karne par portal warning box show karta hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapke GSTR-3B me kabhi system-calculated interest auto-fill hua hai?\n\nSource: Section 50, CGST Act & GST Portal. Sirf jaankari ke liye.\n\n#GST #GSTR3B #Rohini #Pitampura #Delhi #Gurugram #TaxRules #BusinessTips #CharteredAccountant #Traders",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST COMPLIANCE",
+      "kicker": "TRADERS & SHOP OWNERS",
+      "title": "GSTR-3B Late Hui? *Auto Interest* Se Bachen!",
+      "sub": "Table 5.1 auto-calculation rules jo har shopkeeper ko pata hone chahiye.",
+      "chips": [
+        "⚠️ 18% Interest Rate",
+        "💵 Cash Ledger Rule",
+        "📊 Auto Table 5.1"
+      ],
+      "badge_icon": "📌",
+      "badge_small": "Interest Rate",
+      "badge_big": "18% p.a."
+    },
+    {
+      "type": "text",
+      "tag": "KNOW THE LAW",
+      "title": "Section 50 Auto-Interest Kaise Lagta Hai?",
+      "paras": [
+        "Jab return due date ke baad file hota hai, GST portal exact delay days record kar leta hai.",
+        "Agle mahine ke GSTR-3B me system automatically 18% per annum ke hisaab se interest calculate karke Table 5.1 me daal deta hai.",
+        "Pehle ye manual tha, ab system system-generated tax liability par khud calculation karta hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "TAX CALCULATION",
+      "title": "Gross Tax vs Net Cash Liability",
+      "cards": [
+        {
+          "label": "ITC Utilised Portion",
+          "what": "Electronic Credit Ledger se settle kiya gaya tax amount.",
+          "limit_small": "Interest Rate",
+          "limit_big": "0% Interest",
+          "pay_small": "Applicability",
+          "pay_big": "No Section 50 Charge"
+        },
+        {
+          "label": "Net Cash Liability",
+          "what": "Electronic Cash Ledger (Challan) se pay kiya gaya net tax.",
+          "limit_small": "Interest Rate",
+          "limit_big": "18% Per Annum",
+          "pay_small": "Calculation",
+          "pay_big": "Per Day Delayed Basis"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "PRACTICAL ADVICE",
+      "title": "Traders Ke Liye 4 Golden Rules",
+      "items": [
+        "Due date se pehle cash ledger me tax advance deposit rakhein.",
+        "Auto-computed interest ko bina solid calculation manually kam na karein.",
+        "ITC claims time par book karein taaki net cash liability minimum rahe.",
+        "Scrutiny notice se bachne ke liye portal warning alert ignore na karein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "DISCUSSION",
+      "title": "Vyapaar Me Compliance",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke GSTR-3B me portal ne kabhi auto-calculated interest populate kiya hai?",
+      "source": "Source: Section 50, CGST Act. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-14"
+}

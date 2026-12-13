@@ -1,0 +1,89 @@
+{
+  "topic": "CBDT Data Sharing with DEA on PPF & Small Savings Accounts",
+  "why_trending": "CBDT has notified sharing of PAN-wise ITR data with the Department of Economic Affairs (DEA) to detect irregular PPF accounts and excess deposits.",
+  "sources": [
+    "https://incometaxindia.gov.in",
+    "https://dea.gov.in"
+  ],
+  "linkedin_post": "\"Sir, mere do alag banks mein PPF account chal rahe hain... kya income tax department ko pata chalega?\"\n\nKal ek client ne office aakar yeh sawaal poocha. Unka maanna tha ki alag-alag banks hone se dono jagah tax-free interest jama hota rahega aur kisi ko khabar nahi hogi.\n\nLekin ab department ka compliance system kaafi badal chuka hai. CBDT ne Section 138 ke tehat Department of Economic Affairs (DEA) ke saath PAN-wise ITR data share karne ka notification issue kiya hai. Iska maqsad PPF aur Sukanya Samriddhi jaise Small Savings Accounts mein irregularities ko check karna hai.\n\nAgar aapke paas PPF account hai, toh yeh zaroori niyam dhyan mein rakhein:\n\n✔️ Ek Vyakti, Ek Account: Public Provident Fund rules ke mutabiq ek vyakti apne naam par pure desh mein sirf ek hi PPF account rakh sakta hai.\n✔️ ₹1.5 Lakh ki Ceiling: Ek financial year mein maximum deposit limit ₹1.5 lakh hai. Agar aapne apne aur minor bachhe ke naam par account khola hai, toh dono ka kul deposit milakar bhi yeh limit cross nahi ho sakti.\n✔️ Excess par Zero Interest: Kisi doosre ya irregular account mein jama kiye gaye excess amount par koi interest nahi milta, aur pehle mila interest reverse ho sakta hai.\n✔️ Automated Verification: PAN linkage ki wajah se multiple accounts aur limit breach turant highlight ho jate hain.\n\nAgar anjaane mein do accounts khul gaye the, toh bank ya post office jakar unhe merge ya regularise karwana zaroori hai.\n\nKya aapko lagta hai ki government departments ke beech data-sharing se small savings schemes ka misuse rukega? Apni rai comments mein zaroor likhein.\n\n#IncomeTax #PPF #DelhiBusiness #Gurugram #Rohini #Pitampura #TaxCompliance #CharteredAccountant",
+  "instagram_caption": "Do alag banks mein PPF accounts aur tax-free interest ka chakkar? 🛑\n\nEk client ne office aakar poocha ki kya do alag banks mein PPF maintain karne se koi notice aa sakta hai? Jawab hai — PPF scheme ke rules ke mutabiq doosra account irregular maana jata hai.\n\nAb CBDT ne Department of Economic Affairs (DEA) ke saath PAN-wise ITR data share karna shuru kar diya hai taaki Small Savings Accounts ki regular checking ho sake.\n\nZaroori compliance baatein:\n✔️ Pure desh mein ek vyakti ke naam par sirf 1 PPF account allowed hai.\n✔️ Self aur minor ke account ka aggregate annual deposit limit ₹1.5 lakh hai.\n✔️ Irregular account ya ceiling se upar ke deposit par zero interest milta hai.\n✔️ Agar do accounts hain toh branch jaakar unhe merge karwane ka process shuru karein.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne apne PPF account ko single account rule ke mutabiq verify kar liya hai? Comment karke batayein!\n\nSource: CBDT Notification & Public Provident Fund Scheme Rules. Sirf jaankari ke liye.\n\n#PPF #IncomeTax #CBDT #Delhi #Gurugram #Rohini #Pitampura #TaxAwareness #PersonalFinance #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "PPF & TAX ALERT",
+      "kicker": "CBDT & DEA Data Sharing",
+      "title": "Kya aapke paas *do PPF* accounts hain?",
+      "sub": "CBDT ab DEA ke saath PAN-wise ITR data share kar raha hai",
+      "chips": [
+        {
+          "icon": "🏦",
+          "label": "1 Person 1 PPF"
+        },
+        {
+          "icon": "📊",
+          "label": "CBDT Data Share"
+        },
+        {
+          "icon": "⚠️",
+          "label": "₹1.5L Limit"
+        }
+      ],
+      "badge_icon": "⚠️",
+      "badge_small": "Annual Ceiling",
+      "badge_big": "Max ₹1.5 Lakh/Yr"
+    },
+    {
+      "type": "text",
+      "tag": "CLIENT STORY",
+      "title": "Office Mein Poocha Gaya Sawaal",
+      "paras": [
+        "Ek client office aaye aur bole — 'Sir, do alag banks mein PPF account khol rakha hai, kya department ko pata chalega?'",
+        "Kayi log sochte hain ki alag bank hone se information share nahi hoti, par PPF ke statutory rules bilkul clear hain.",
+        "Ab CBDT ne Department of Economic Affairs ke saath PAN-wise data exchange notify kar diya hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "RULES CHECK",
+      "title": "Valid vs Irregular Account",
+      "cards": [
+        {
+          "label": "Single Valid PPF",
+          "what": "1 individual ke naam par sirf 1 account pure desh mein",
+          "limit_small": "Annual Deposit",
+          "limit_big": "Max ₹1.5 Lakh",
+          "pay_small": "Interest Status",
+          "pay_big": "Fully Tax-Free"
+        },
+        {
+          "label": "Second / Irregular",
+          "what": "Same vyakti ka doosra account invalid mana jata hai",
+          "limit_small": "Excess Deposit",
+          "limit_big": "Beyond ₹1.5L",
+          "pay_small": "Interest Status",
+          "pay_big": "Zero / Reverse"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION POINTS",
+      "title": "Aapko Kya Dhyan Rakhna Hai?",
+      "items": [
+        "CBDT aur DEA ab PAN level par small savings data cross-check kar rahe hain.",
+        "Self aur minor bache ke PPF account ki total combined limit ₹1.5 lakh hai.",
+        "Agar do accounts active hain toh bank branch jaakar merge request dein.",
+        "Irregular account par mila purana interest bhi recover ho sakta hai."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "AWARENESS",
+      "title": "Compliance First",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne apne PPF aur small savings accounts ko single PAN ke mutabiq verify karwaya hai?",
+      "source": "Source: CBDT Notification & Public Provident Fund Scheme Rules. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-14"
+}

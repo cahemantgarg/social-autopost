@@ -1,0 +1,80 @@
+{
+  "topic": "Capital Gains Exemption on Delayed Builder Possession (Section 54/54F)",
+  "why_trending": "Recent ITAT rulings reaffirm that capital gains tax exemption under Section 54/54F cannot be denied to genuine home buyers merely because the builder delayed possession beyond 3 years.",
+  "sources": [
+    "https://taxguru.in/income-tax/section-54f-deduction-allowed-full-payment-itr-due-date-despite-delayed-possession-itat-bangalore.html",
+    "https://incometaxindia.gov.in"
+  ],
+  "linkedin_post": "Purani property ya investments bech kar builder ke under-construction flat mein paisa lagaya, par builder ne 3 saal mein possession nahi diya? Kya aapka capital gains exemption chhin jayega?\n\nDelhi NCR aur Gurugram mein yeh samasya hazaron home buyers ke sath aati hai. Section 54 aur 54F ke mutabiq, capital gains tax bachane ke liye naye ghar ka construction 3 saal ke andar poora hona chahiye.\n\nAise mamlon par ITAT aur High Courts ka rukh bilkul spasht hai:\n\n✔️ Agar buyer ne ITR due date aur prescribed time ke andar poora paisa builder ko de diya hai, toh deduction mana nahi kiya ja sakta.\n✔️ Builder dwara construction ya possession mein deri buyer ke control se bahar ka mamla hai.\n✔️ Jo paisa builder ko immediately nahi diya gaya, use ITR due date se pehle Capital Gains Account Scheme (CGAS) mein park karna anivarya hai.\n✔️ Builder payment receipts, allotment letter, builder emails aur RERA filings ke saboot zaroor sambhal kar rakhein.\n\nKanoon ka uddeshya genuine residential investment ko encourage karna hai, builder ki deri par buyer ko saza dena nahi.\n\nKya aapne ya aapke kisi parichit ne under-construction flat mein capital gains invest kiya hai?\n\n#Rohini #Pitampura #Gurugram #DelhiBusiness #CapitalGains #IncomeTax #HomeBuyers #CharteredAccountant",
+  "instagram_caption": "Builder ne flat ka possession latka diya toh kya Income Tax Department aapki tax exemption cancel kar sakta hai? 🏠⏳\n\nDelhi NCR aur Gurugram mein kai log purani property bech kar under-construction flat book karte hain taaki Section 54 ya 54F mein capital gains tax bach sake. Lekin jab 3 saal mein possession nahi milta, toh tax notice ka darr satane lagta hai.\n\nTribunals aur courts ne baar-baar genuine buyers ko badi rahat di hai:\n\n✔️ Agar aapne apna paisa prescribed time mein invest kar diya hai, toh builder delay ke liye aap zimmedar nahi hain.\n✔️ Bacha hua unutilized paisa ITR due date se pehle CGAS account mein hona chahiye.\n✔️ Allotment papers aur builder follow-ups ka complete documentation ready rakhein.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne ya kisi parichit ne under-construction flat mein capital gains invest kiya hai?\n\nSource: ITAT rulings & Income Tax Act. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #CapitalGains #IncomeTaxIndia #HomeBuyers #TaxPlanning #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "INCOME TAX EXPLAINER",
+      "kicker": "Ghar Kharidne Par Tax Chhoot",
+      "title": "Builder ne flat late kiya toh *tax lagega*?",
+      "sub": "Capital gains exemption aur possession delay ke zaroori niyam",
+      "chips": [
+        "🏠 Section 54/54F",
+        "⏳ 3-Saal Rule",
+        "⚖️ ITAT Rahat"
+      ],
+      "badge_icon": "💡",
+      "badge_small": "Home Buyer Relief",
+      "badge_big": "Delayed Possession"
+    },
+    {
+      "type": "text",
+      "tag": "KANOON KYA KEHTA HAI",
+      "title": "Naya Ghar Aur 3 Saal Ka Niyam",
+      "paras": [
+        "Section 54 ya 54F ke tehat residential house mein invest karke capital gains tax se poori chhoot milti hai.",
+        "Niyam yeh kehta hai ki naye flat ka construction ya possession 3 saal ke andar complete hona chahiye.",
+        "Delhi NCR aur Gurugram mein aksar builder possession time par nahi dete, jisse buyers par tax ka khatra mandrata hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "INSPECTION & RULING",
+      "title": "Tax Officer vs Courts Ka Stand",
+      "cards": [
+        {
+          "label": "Tax Officer Ka Stand",
+          "what": "Agar 3 saal mein flat ki physical possession ya registry nahi mili, toh exemption cancel karke tax demand nikalna.",
+          "limit_small": "Condition",
+          "limit_big": "Strict 3 Years",
+          "pay_small": "Exemption",
+          "pay_big": "Disallowed"
+        },
+        {
+          "label": "Courts Aur ITAT Ka Faisla",
+          "what": "Agar buyer ne poora payment due date se pehle kar diya hai, toh builder delay par buyer se tax nahi vasoola ja sakta.",
+          "limit_small": "Relief",
+          "limit_big": "Genuine Intent",
+          "pay_small": "Exemption",
+          "pay_big": "Allowed"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "BUYER CHECKLIST",
+      "title": "Notice Se Bachav Ke Zaroori Kadam",
+      "items": [
+        "Builder agreement aur payment receipts ka complete record sambhal kar rakhein.",
+        "Unutilized funds ITR due date se pehle CGAS account mein deposit karein.",
+        "Builder ke delay notices, correspondence aur RERA complaints file mein rakhein.",
+        "ITR file karte waqt Capital Gains schedule mein sahi disclosures zaroor bharein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SAMJHDARI KI BAAT",
+      "title": "Pukhta Saboot Hi Sabse Bada Bachav Hai",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne ya kisi parichit ne under-construction flat mein capital gains invest kiya hai?",
+      "source": "Source: ITAT rulings & Income Tax Act. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-14"
+}

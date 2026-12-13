@@ -1,0 +1,68 @@
+{
+  "topic": "GST Registration for Startups in Co-working Spaces",
+  "why_trending": "GSTN portal recently expanded business activity classifications to specifically include Co-working Spaces, resolving registration ambiguities for shared workspace operators and startups.",
+  "sources": [
+    "https://www.gst.gov.in",
+    "https://taxguru.in"
+  ],
+  "linkedin_post": "Startups aur consulting firms ke liye co-working space se kaam shuru karna standard ban chuka hai. Par GST registration ke waqt address verification hamesha ek sensitive mudda raha hai.\n\nGSTN portal ne Business Activity classification ko update karke 'Co-working Spaces' ko specific category ke roop me shamil kiya hai. Is badlav ka direct impact startups aur shared workspace operators dono par padta hai.\n\nCo-working space se GST registration lete waqt ye 4 baatein dhyan me rakhna zaroori hai:\n\n✔️ Desk Allocation & Agreement: Co-working operator ke sath sub-lease agreement ya service agreement clear ho, jisme specific desk ya cabin space clearly mentioned ho.\n\n✔️ Landlord NOC: Operator ke paas original landlord ka valid NOC hona chahiye jisme sub-leasing ya shared office ki permission clear ho.\n\n✔️ Electricity Bill: Premise ka recent electricity bill (within 2 months) proof of ownership ya possession ke tor par upload karna padta hai.\n\n✔️ Signage & Presence: Shared premises me bhi aapki firm ka name board visible hona chahiye, kyunki physical verification ke waqt officer name board aur physical seating verify karte hain.\n\nProper documentation ke bina officers clarification notice (REG-03) issue kar dete hain ya application reject ho sakti hai.\n\nKya aapne ya aapke kisi client ne co-working space se GST lete waqt physical verification notice face kiya hai?\n\n#Rohini #Pitampura #Gurugram #DelhiBusiness #GST #StartupsIndia #TaxCompliance #CharteredAccountant",
+  "instagram_caption": "Co-working space se startup shuru kar rahe hain? To GST registration ke ye rules zaroor note karein! 🏢\n\nGurugram aur Delhi me bahut se founders co-working spaces se operate karte hain. GSTN portal ne ab business activity options me Co-working Spaces ko clearly classify kar diya hai, jisse verification me pehle se behtar clarity aayi hai.\n\nShared premises se registration ke 4 zaroori steps:\n\n✔️ Service / Desk Agreement: Operator ke sath clear agreement jisme lock-in, desk details aur commercial terms saaf likhi hon.\n✔️ Landlord NOC: Master landlord ka NOC jo co-working operator ko premises sub-let karne ki permission deta ho.\n✔️ Electricity Bill: Shared building ka latest bijli ka bill valid address proof ke tor par lagta hai.\n✔️ Visible Signage: Shared office desk par apni firm ka registered name display hona physical verification me help karta hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapko co-working address par GST registration lene me kisi query ka samna karna pada?\n\nSource: GSTN Portal & CGST Rules. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GST #StartupsIndia #BusinessCompliance #MSME #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "STARTUP & GST",
+      "kicker": "CO-WORKING UPDATE",
+      "title": "Co-working space se *GST Registration*?",
+      "sub": "GST portal par naye classification aur zaroori rules",
+      "chips": [
+        "🏢 Shared Offices",
+        "📄 Valid NOC",
+        "⚖️ GST Rules"
+      ],
+      "badge_icon": "🏢",
+      "badge_small": "GSTN Update",
+      "badge_big": "Co-working Listed"
+    },
+    {
+      "type": "text",
+      "tag": "PORTAL UPDATE",
+      "title": "GST Portal par kya badla?",
+      "paras": [
+        "GSTN ne registration portal par Business Activity list expand ki hai.",
+        "Co-working spaces ko ab specific business category ke roop me classify kiya gaya hai.",
+        "Isse shared spaces me operate karne wale startups aur operators ko registration me clarity milegi."
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "KEY DOCUMENTS",
+      "title": "Co-working me GST ke 4 zaroori papers",
+      "items": [
+        "Co-working operator ke sath formal desk agreement",
+        "Original property owner ka valid NOC",
+        "Premises ka latest electricity bill (2 months)",
+        "Authorized signatory ka KYC aur board resolution"
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "COMPLIANCE CHECK",
+      "title": "Application rejection se kaise bachein?",
+      "items": [
+        "Desk allocation agreement me address exact match ho",
+        "Shared space me firm ka name board laga ho",
+        "Clarification notice (REG-03) aane par 7 din me reply karein",
+        "Biometric Aadhaar authentication timely complete karein"
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SUMMARY",
+      "title": "Proper documents se approval aasan",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapko co-working address par GST registration lene me koi dikkat aayi?",
+      "source": "Source: GSTN Portal Updates & CGST Rules. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-14"
+}
