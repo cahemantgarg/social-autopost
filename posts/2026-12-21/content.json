@@ -1,0 +1,89 @@
+{
+  "topic": "MCA Annual Compliance: Form AOC-4 & MGT-7 Deadlines and Late Fees",
+  "why_trending": "Companies wrapping up year-end filings face severe ₹100/day uncapped penalties under MCA for delayed AOC-4 and MGT-7 returns.",
+  "sources": [
+    "https://www.mca.gov.in",
+    "https://taxguru.in/company-law/mca-extends-aoc-4-mgt-7-filing-deadlines.html"
+  ],
+  "linkedin_post": "Agar aap Delhi ya Gurugram me Private Limited company ya OPC chalate hain, toh ye ROC compliance alert dhyan se padhein.\n\nKaafi business owners ITR aur GST returns file karke sochte hain ki saal ka compliance khatam ho gaya. Lekin Companies Act, 2013 ke tehat Ministry of Corporate Affairs (MCA) me annual filings utni hi zaroori hain.\n\nHar private company ko saal me do zaroori forms file karne hote hain:\n\n✔️ Form AOC-4: Company ki AGM ke 30 din ke andar balance sheet, P&L account, auditor's report aur Board report submit karni hoti hai.\n✔️ Form MGT-7 / MGT-7A: AGM ke 60 din ke andar company ki annual return, shareholding pattern aur directorship details file hoti hain (Small companies aur OPC ke liye MGT-7A).\n✔️ ₹100 Per Day Late Fee: Deadline ke baad filing karne par ₹100 prati din prati form additional fee lagti hai, aur iski koi upper limit nahi hai.\n✔️ Director Risk: Lagataar 3 saal annual filings default hone par directors disqualify bhi ho sakte hain under Section 164(2).\n\nMCA V3 portal par forms upload karne ke liye director ka valid DSC aur registered credentials active hona zaroori hai.\n\nKya aapki company ne FY 2025-26 ki AOC-4 aur MGT-7 filings samay par complete kar li hain? Comments me batayein.\n\n#MCA #ROC #CompanyCompliance #PvtLtd #Rohini #Pitampura #Gurugram #DelhiBusiness #CharteredAccountant",
+  "instagram_caption": "Pvt Ltd ya OPC chala rahe hain? ROC annual filing miss mat karna! 🏢⚠️\n\nAksar business owners ITR aur GST file karke sochte hain ki compliance complete ho gaya, lekin MCA annual filings ko ignore karna bohot mehenga pad sakta hai.\n\nCompanies Act ke mukhya rules:\n\n✔️ Form AOC-4: AGM ke 30 din ke andar balance sheet aur financials file karna zaroori hai.\n✔️ Form MGT-7 / MGT-7A: AGM ke 60 din ke andar annual return aur shareholding details submit hoti hain.\n✔️ ₹100 Per Day Late Fee: Har form par rozana ₹100 ki additional fee lagti hai bina kisi upper ceiling ke.\n✔️ Active DSC Check: Filing se pehle directors ka DSC V3 portal par verified hona chahiye.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nAapse sawaal: Kya aapki company ki is saal ki ROC filings complete ho chuki hain?\n\nSource: Ministry of Corporate Affairs (MCA), Companies Act 2013. Sirf jaankari ke liye.\n\n#MCA #ROC #CompanyCompliance #PvtLtd #StartupsIndia #Rohini #Pitampura #Delhi #Gurugram #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "ROC COMPLIANCE ALERT",
+      "kicker": "Pvt Ltd & OPC Directors Ke Liye",
+      "title": "Company Annual Filings: *₹100 Per Day* Late Fee Se Kaise Bachein?",
+      "sub": "AOC-4 aur MGT-7 annual compliance ki zaroori baatein.",
+      "chips": [
+        [
+          "🏢",
+          "Pvt Ltd & OPC"
+        ],
+        [
+          "⚠️",
+          "₹100/Day Fine"
+        ],
+        [
+          "📅",
+          "ROC Deadlines"
+        ]
+      ],
+      "badge_icon": "⏳",
+      "badge_small": "Daily Penalty",
+      "badge_big": "₹100 / Day"
+    },
+    {
+      "type": "text",
+      "tag": "KYA HAI RULES",
+      "title": "ITR ke baad ROC filing zaroori kyun hai?",
+      "paras": [
+        "Kaafi directors sochte hain ki ITR aur GST file ho gaya toh compliance poori. Lekin MCA annual filing bilkul alag mandatory requirement hai.",
+        "Har Private Limited company aur OPC ko saal me do mukhya forms ROC portal par electronically file karne hote hain.",
+        "Deadline miss hone par har form par rozana ₹100 ki additional fee judti hai, jiski koi maximum ceiling limit nahi hoti."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "FORMS OVERVIEW",
+      "title": "AOC-4 vs MGT-7: Dono me kya antar hai?",
+      "cards": [
+        {
+          "label": "Form AOC-4",
+          "what": "Audited Financials & Board Report",
+          "limit_small": "Due Timeline",
+          "limit_big": "30 Days of AGM",
+          "pay_small": "Late Fee",
+          "pay_big": "₹100/Day"
+        },
+        {
+          "label": "Form MGT-7 / 7A",
+          "what": "Annual Return & Shareholding",
+          "limit_small": "Due Timeline",
+          "limit_big": "60 Days of AGM",
+          "pay_small": "Late Fee",
+          "pay_big": "₹100/Day"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "DIRECTORS CHECKLIST",
+      "title": "Filing se pehle ye 4 checks zaroor karein",
+      "items": [
+        "MCA V3 portal par Director aur Professional ke login credentials active hon.",
+        "Forms sign karne se pehle Director ka DSC valid aur MCA par register ho.",
+        "Small companies aur OPC ke liye condensed Form MGT-7A apply hota hai.",
+        "Balance sheet ke saath Director's Report aur Audit Report attach karein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "MCA COMPLIANCE",
+      "title": "Timely Compliance Se Heavy Penalty Se Bachein",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapki Pvt Ltd company ki FY 2025-26 ki AOC-4 aur MGT-7 filing complete ho chuki hai?",
+      "source": "Source: Ministry of Corporate Affairs (MCA), Companies Act 2013. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-14"
+}
