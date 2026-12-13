@@ -1,0 +1,88 @@
+{
+  "topic": "GSTR-9 and GSTR-9C for FY 2025-26: Turnover Limits and Exemptions",
+  "why_trending": "With the 31 December 2026 deadline approaching for FY 2025-26 annual returns, small business owners need clarity on who is exempt and who must file.",
+  "sources": [
+    "https://cbic.gov.in",
+    "https://www.gst.gov.in"
+  ],
+  "linkedin_post": "Kya har GST registered business ko 31 December tak GSTR-9 annual return bharna zaroori hai?\n\nBahut se small traders aur shop owners is confusion mein rehte hain ki Annual Return unke liye compulsory hai ya optional.\n\nFY 2025-26 ke liye GST Annual Return ke 4 practical rules:\n\n1. Turnover up to ₹2 Crore: Agar aapka aggregate turnover financial year mein ₹2 Crore tak hai, toh GSTR-9 file karna optional hai. Chhote traders ke liye government ne exemption continue rakhi hai.\n\n2. Turnover ₹2 Crore se ₹5 Crore: Agar aggregate turnover ₹2 Crore cross karta hai, toh GSTR-9 file karna mandatory hai. Lekin ₹5 Crore tak GSTR-9C (reconciliation statement) required nahi hai.\n\n3. Turnover ₹5 Crore se upar: Aise taxpayers ko GSTR-9 ke saath-saath self-certified GSTR-9C reconciliation statement bhi file karna zaroori hai.\n\n4. No Revision Facility: GSTR-9 ek baar submit ho gaya toh revise nahi ho sakta. Isliye monthly GSTR-1, GSTR-3B aur books of accounts ka pehle hi aapas mein thorough reconciliation kar lena chahiye.\n\nFY 2025-26 ki filing deadline 31 December 2026 hai. Last minute portal rush se bachne ke liye data time par verify karein.\n\nAapke business ka books vs GST return reconciliation complete ho gaya ya abhi progress mein hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #GST #GSTR9 #CharteredAccountant #TaxCompliance",
+  "instagram_caption": "31 December se pehle GSTR-9 file karna zaroori hai ya nahi? 📊\n\nFY 2025-26 ke GST Annual Return ki deadline 31 December 2026 nazdeek hai. Bohot se traders aur small business owners ko lagta hai ki har GSTIN par GSTR-9 bharna compulsory hai, jabki aisa nahi hai.\n\nKey rules jo har business owner ko pata hone chahiye:\n\n✔️ ₹2 Crore tak turnover: GSTR-9 filing optional aur exempt hai.\n✔️ ₹2 Crore se zyada turnover: GSTR-9 file karna mandatory hai.\n✔️ ₹5 Crore se zyada turnover: GSTR-9 ke saath self-certified GSTR-9C bhi zaroori hai.\n✔️ GSTR-9 submit hone ke baad revise nahi ho sakta, isliye books aur portal data pehle reconcile karein.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapka FY 2025-26 ka annual GST data reconcile ho chuka hai? Comments mein batayein!\n\nSource: cbic.gov.in & gst.gov.in. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GST #GSTR9 #GSTR9C #TaxCompliance #CharteredAccountant #DelhiBusiness",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST ANNUAL RETURN",
+      "kicker": "FY 2025-26 DEADLINE",
+      "title": "Kya aapko *GSTR-9* bharna zaroori hai?",
+      "sub": "Small businesses ke liye turnover limits aur exemptions",
+      "chips": [
+        [
+          "📦",
+          "Turnover Limits"
+        ],
+        [
+          "⚠️",
+          "No Revision"
+        ],
+        [
+          "🗓️",
+          "31 Dec Due Date"
+        ]
+      ],
+      "badge_icon": "🗓️",
+      "badge_small": "Due Date",
+      "badge_big": "31 Dec 2026"
+    },
+    {
+      "type": "text",
+      "tag": "GSTR-9 BASICS",
+      "title": "Annual Return Kya Hai?",
+      "paras": [
+        "FY 2025-26 ka GST Annual Return file karne ki aakhiri tareekh **31 December 2026** hai.",
+        "Yeh poore saal ke sales, purchases, taxes paid aur Input Tax Credit (*ITC*) ka final consolidated hisaab hota hai.",
+        "Lekin har registered business ke liye yeh mandatory nahi hai. Turnover ke hisaab se exemptions milti hain."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "TURNOVER LIMITS",
+      "title": "Kisko File Karna Hai?",
+      "cards": [
+        {
+          "label": "Turnover Up To ₹2 Cr",
+          "what": "Small Traders & Shops",
+          "limit_small": "GSTR-9 Status",
+          "limit_big": "Optional (Exempt)",
+          "pay_small": "GSTR-9C Status",
+          "pay_big": "Not Required"
+        },
+        {
+          "label": "Turnover Above ₹2 Cr",
+          "what": "Growing Businesses",
+          "limit_small": "GSTR-9 Status",
+          "limit_big": "Mandatory",
+          "pay_small": "GSTR-9C (Above ₹5 Cr)",
+          "pay_big": "Mandatory"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "FILING CHECKLIST",
+      "title": "Filing Se Pehle 4 Zaroori Baatein",
+      "items": [
+        "**Books vs GSTR-1/3B**: Sales aur tax liability ko financial accounts se match karein.",
+        "**ITC Reconciliation**: GSTR-2B aur purchase register ka difference identify karein.",
+        "**No Revision Allowed**: GSTR-9 file hone ke baad amend ya edit nahi ho sakta.",
+        "**Late Fee Se Bachein**: 31 December ke baad delayed filing par daily late fee lagti hai."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "COMPLIANCE ADVISORY",
+      "title": "Timely Filing Se Notice Se Bachein",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne FY 2025-26 ka books aur GST return reconciliation shuru kar diya hai?",
+      "source": "Source: cbic.gov.in & gst.gov.in. Sirf jaankari ke liye."
+    }
+  ]
+}
