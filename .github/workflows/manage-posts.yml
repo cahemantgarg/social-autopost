@@ -1,0 +1,78 @@
+name: Manage posts (aage ki posts / edits)
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Aaj se kitne din aage tak posts taiyaar rakhni hain (1-14)"
+        default: "7"
+  push:                      # jab aap GitHub par koi post edit / delete / skip karte hain
+    branches: [main]
+    paths:
+      - "posts/**"
+      - "config.json"
+      - "prompts/**"
+      - "autopost/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  manage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_FALLBACKS: ${{ vars.GEMINI_FALLBACKS || 'gemini-3.5-flash-lite' }}
+      OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4.1' }}
+      QUEUE_DAYS: ${{ vars.QUEUE_DAYS }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      DAYS: ${{ github.event.inputs.days }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  # v6.1.0
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
+        with:
+          python-version: "3.12"
+      # Note: no pull_request trigger, so strangers' forks/PRs can never run it or see secrets.
+
+      - name: Install
+        run: bash tools/install.sh
+
+      - name: Aapke edits ke hisaab se slides dobara banao
+        run: python -m autopost.main rerender
+
+      - name: Aage ke dinon ki posts banao
+        id: plan
+        continue-on-error: true
+        run: python -m autopost.main plan "$DAYS"
+
+      - name: Save (beech mein bhi, taaki bani hui posts na khoyein)
+        if: always()
+        run: bash tools/commit.sh "Queue update $(TZ=Asia/Kolkata date '+%F %H:%M')"
+
+      - name: Connections check + dashboard
+        if: always()
+        continue-on-error: true
+        run: |
+          python -m autopost.main health
+          python -m autopost.dashboard
+
+      - name: Save dashboard
+        if: always()
+        run: bash tools/commit.sh "Dashboard $(TZ=Asia/Kolkata date '+%F %H:%M')"
+
+      - name: Result
+        if: steps.plan.outcome == 'failure'
+        run: |
+          echo "Kuch posts nahi ban payi — wajah dashboard par 'Advance posts' mein likhi hai."
+          exit 1

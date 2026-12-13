@@ -2,8 +2,10 @@ name: Daily LinkedIn + Instagram post
 
 on:
   schedule:
-    - cron: "7 5 * * *"   # 05:07 UTC = 10:37 AM IST, every day
-  workflow_dispatch:       # "Run workflow" button for a manual run
+    - cron: "7 5 * * *"    # 10:37 AM IST - roz ki post
+    - cron: "37 7 * * *"   # 1:07 PM IST - dobara koshish, sirf agar subah post nahi gayi
+    - cron: "37 12 * * *"  # 6:07 PM IST - aakhri koshish
+  workflow_dispatch:       # "Run workflow" button
     inputs:
       dry_run:
         description: "Sirf bana kar dikhao, post mat karo (true/false)"
@@ -13,17 +15,19 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-post
+  group: autopost
   cancel-in-progress: false
 
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
-      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_FALLBACKS: ${{ vars.GEMINI_FALLBACKS || 'gemini-3.5-flash-lite' }}
       OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4.1' }}
+      QUEUE_DAYS: ${{ vars.QUEUE_DAYS }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
@@ -32,6 +36,8 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+      # Only the last attempt of the day (or a manual run) turns red and emails you on failure.
+      FINAL: ${{ github.event_name != 'schedule' || github.event.schedule == '37 12 * * *' }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  # v6.1.0
 
@@ -40,34 +46,46 @@ jobs:
           python-version: "3.12"
       # Note: this workflow has no pull_request trigger, so strangers' forks/PRs can never run it or see secrets.
 
-      - name: Install
-        run: |
-          pip install -r requirements.txt
-          python -m playwright install --with-deps chromium
-          sudo apt-get install -y fonts-noto-color-emoji
-          mkdir -p ~/.fonts
-          for w in Regular Medium SemiBold Bold ExtraBold; do
-            curl -sL -o ~/.fonts/Poppins-$w.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-$w.ttf
-          done
-          fc-cache -f
+      - name: Aaj post baaki hai?
+        id: check
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python tools/need_post.py
 
-      - name: Research + write + make slides
+      - name: Install
+        if: steps.check.outputs.post == 'true' || steps.check.outputs.plan == 'true'
+        run: bash tools/install.sh
+
+      - name: Aaj ki post taiyaar karo (queue se, ya nayi)
+        id: gen
+        if: steps.check.outputs.post == 'true'
+        continue-on-error: ${{ env.FINAL != 'true' }}
         run: python -m autopost.main generate
 
-      - name: Save images to repo (Instagram needs a public image URL)
+      - name: Images repo mein save (Instagram ko public URL chahiye)
+        if: steps.gen.outcome == 'success'
         run: |
-          git config user.name "autopost-bot"
-          git config user.email "autopost-bot@users.noreply.github.com"
-          git add posts state
-          git diff --cached --quiet || git commit -m "Post content for $(TZ=Asia/Kolkata date +%F)"
-          git push
+          bash tools/commit.sh "Post content for $(TZ=Asia/Kolkata date +%F)"
           sleep 20
 
-      - name: Publish to LinkedIn + Instagram
+      - name: LinkedIn + Instagram par post
+        id: pub
+        if: steps.gen.outcome == 'success'
+        continue-on-error: ${{ env.FINAL != 'true' }}
         run: python -m autopost.main publish
 
-      - name: Save history
-        if: always()
+      - name: Aage ke dinon ki posts taiyaar rakho
+        if: always() && (steps.check.outputs.plan == 'true') && env.DRY_RUN != 'true'
+        continue-on-error: true
+        run: python -m autopost.main plan
+
+      - name: Connections check + dashboard
+        if: always() && (steps.check.outputs.post == 'true' || steps.check.outputs.plan == 'true')
+        continue-on-error: true
         run: |
-          git add state
-          git diff --cached --quiet || (git commit -m "History $(TZ=Asia/Kolkata date +%F)" && git push)
+          python -m autopost.main health
+          python -m autopost.dashboard
+
+      - name: Save history, queue, dashboard
+        if: always() && (steps.check.outputs.post == 'true' || steps.check.outputs.plan == 'true')
+        run: bash tools/commit.sh "Run $(TZ=Asia/Kolkata date '+%F %H:%M')"
