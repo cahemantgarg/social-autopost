@@ -51,7 +51,10 @@ def _status_line(label, s):
     if not s:
         return ""
     cls = "ok" if s.get("ok") else "bad"
-    return (f'<div class="st {cls}"><span class="d"></span><div><b>{H(label)}:</b> {H(s.get("message", ""))}'
+    msg = s.get("message", "")
+    if s.get("expires") and "khatam" not in msg:
+        msg += f" | token {dt.date.fromisoformat(s['expires']).strftime('%d %b %Y')} tak chalega"
+    return (f'<div class="st {cls}"><span class="d"></span><div><b>{H(label)}:</b> {H(msg)}'
             f'{" <small>(" + H(s["time"]) + ")</small>" if s.get("time") else ""}</div></div>')
 
 
