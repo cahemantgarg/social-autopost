@@ -1,0 +1,89 @@
+{
+  "topic": "GST Registration Cancellation Simplified Advisory",
+  "why_trending": "GSTN has recently issued an advisory introducing a revised and simplified process for cancellation of GST registration.",
+  "sources": [
+    "https://www.gst.gov.in",
+    "https://www.legal500.com"
+  ],
+  "linkedin_post": "Kya aapka bhi koi band ho chuka business ya extra GST registration bina use ke chal raha hai?\n\nTrader bhaiyon aur dukaandaron ke liye ek badi update aayi hai! GSTN ne GST registration cancellation ke process ko aur zyada simplify kar diya hai taaki unnecessary compliances se bacha ja sake.\n\n✔️ Naye advisory ke mutabiq, ab cancellation application ka process aur zyada streamlined kar diya gaya hai.\n✔️ Agar business band ho gaya hai ya merger/amalgamation hua hai, toh time par cancellation file karna zaroori hai.\n✔️ Der karne par notices aur unnecessary return filing penalties ka risk ban sakta hai.\n\nKya aapne apne Rohini ya Pitampura wale old godown/branch ka GST number abhi tak cancel nahi karwaya hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #GST #GSTRegistration #CharteredAccountant #TaxUpdates",
+  "instagram_caption": "Band ho chuke business ka GST number abhi tak active chhod rakha hai? Yeh galti aapko mehengi pad sakti hai!\n\nGSTN ne GST registration cancellation ke process ko lekar ek naya aur simplified advisory jari kiya hai. Iska maqsad traders aur shop owners ke liye compliances ko aasaan banana hai.\n\n✔️ Simplified steps ke zariye ab cancellation request jaldi process hogi.\n✔️ Unused registrations ko time par band karna compliance risk ko kam karta hai.\n✔️ Portal par naye features se status tracking aur transparent ho gayi hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne kabhi unused GST number cancel karne ki koshish ki hai?\n\nSource: GSTN Advisory. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GSTUpdate #GSTRegistration #BusinessTips #TaxUpdates #GSTN #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST UPDATE",
+      "kicker": "Trader & Shop Owner Alert",
+      "title": "GST Cancellation Hua Aur *Aasaan*",
+      "sub": "GSTN ne jari kiya naya simplified process.",
+      "chips": [
+        {
+          "emoji": "📄",
+          "label": "New Advisory"
+        },
+        {
+          "emoji": "⏱️",
+          "label": "Faster Process"
+        },
+        {
+          "emoji": "🛡️",
+          "label": "Safe Exit"
+        }
+      ],
+      "badge_icon": "🔔",
+      "badge_small": "GSTN Update",
+      "badge_big": "2026"
+    },
+    {
+      "type": "text",
+      "tag": "BACKGROUND",
+      "title": "Kyun Zaroori Hai Cancellation?",
+      "paras": [
+        "Bahut se traders Rohini ya Pitampura me purane ya band ho chuke business ka GST number bina use ke chhod dete hain.",
+        "Jab tak registration active rahega, tab tak NIL returns file karni padti hain warna notices aur late fees lagti hain.",
+        "Naya GSTN advisory is process ko fast aur user-friendly banata hai taaki unnecessary burden khatam ho sake."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "COMPARISON",
+      "title": "Pehle vs Naya Process",
+      "cards": [
+        {
+          "label": "Pehle Ka Tarika",
+          "what": "Complex steps",
+          "limit_small": "Delays",
+          "limit_big": "Long wait",
+          "pay_small": "Manual checks",
+          "pay_big": "High friction"
+        },
+        {
+          "label": "Ab Naya Tarika",
+          "what": "Simplified steps",
+          "limit_small": "Faster approval",
+          "limit_big": "Clear status",
+          "pay_small": "Auto validation",
+          "pay_big": "Less hassle"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "KEY STEPS",
+      "title": "Cancellation Se Pehle Dhyaan Dein",
+      "items": [
+        "Sabhi pending returns file karein",
+        "Stock ka ITC reversal check karein",
+        "Portal par accurate reason select karein",
+        "Acknowledgement number safe rakhein"
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SUMMARY",
+      "title": "Sahi Samay Par Liya Gaya Decision",
+      "q_small": "Aapse Sawaal",
+      "question": "Kya aapka koi purana business registration abhi bhi active hai?",
+      "source": "Source: GSTN Advisory. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-15"
+}
