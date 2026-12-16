@@ -1,0 +1,89 @@
+{
+  "topic": "Mandatory GST Registration of Additional Godowns (APOB)",
+  "why_trending": "GSTN issued revised advisories on core amendment processes and tax authorities are actively scrutinising unregistered storage points and dispatch locations during transit checks.",
+  "sources": [
+    "https://www.gst.gov.in",
+    "https://cbic-gst.gov.in"
+  ],
+  "linkedin_post": "Naya godown le liya, par GST portal par add karna bhool gaye?\n\nAaj ek local trader client office aaye. Business badha toh unhone stock rakhne ke liye paas hi ek naya godown rent par liya. Unka sochna tha: \"GST number toh already hai, godown ka alag se kya batana?\"\n\nLekin GST law mein ye ek serious compliance issue ban sakta hai.\n\nSection 2(85) ke mutabiq, jahan bhi aapka taxable goods store hota hai, wo aapka \"Place of Business\" maana jaata hai. Naya godown ya branch lene par ye baatein zaroor dhyan rakhein:\n\n✔️ Core Field Amendment: Naye godown ko \"Additional Place of Business\" (APOB) ke roop mein Form GST REG-14 file karke add karna anivarya hai.\n✔️ 15 Din Ki Deadline: Nayi jagah par business ya stock shuru karne ke 15 din ke andar portal par amendment file karni hoti hai.\n✔️ Valid Address Proof: Rent agreement, landlord NOC aur latest electricity bill (2 mahine se purana na ho) upload karna zaroori hai.\n✔️ Penalty & Seizure Risk: Unregistered godown mein rakhe stock ko authorities unaccounted maankar Section 122 aur 130 ke tehat notice ya penalty issue kar sakti hain.\n\nE-way bill par bhi dispatch address wahi hona chahiye jo GST portal par registered hai.\n\nKya aapke saare godowns aur godown addresses GST certificate par added hain? Apne vichar comments mein batayein.\n\n#GST #GSTCompliance #Rohini #Pitampura #DelhiBusiness #Gurugram #CharteredAccountant #IndirectTax",
+  "instagram_caption": "Naya godown liya hai toh ye galti bilkul mat karna! 📦\n\nBohot se traders aur business owners stock badhne par naya godown rent par le lete hain, par use GST portal par \"Additional Place of Business\" (APOB) add karna bhool jaate hain.\n\nGST rules ke mutabiq ye baatein dhyan mein rakhein:\n\n✔️ Section 2(85) ke tehat har storage location 'Place of Business' maani jaati hai.\n✔️ Naya godown lene ke 15 din ke andar Form GST REG-14 file karein.\n✔️ Valid rent agreement, landlord NOC aur current electricity bill upload karein.\n✔️ Unregistered premises par stock milne par Section 122 aur 130 ke tehat heavy penalty lag sakti hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapke saare godowns aur branches GST certificate par properly updated hain?\n\nSource: CGST Act 2017 & GSTN Advisories. Sirf jaankari ke liye.\n\n#GST #GSTCompliance #Delhi #Rohini #Pitampura #Gurugram #DelhiBusiness #MSMEIndia #TaxRules #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST COMPLIANCE",
+      "kicker": "Traders & Business Alert",
+      "title": "Naya godown liya? *GST update* kiya kya?",
+      "sub": "Unregistered godown par lag sakti hai bhaari penalty",
+      "chips": [
+        [
+          "📦",
+          "Godown Rules"
+        ],
+        [
+          "⏳",
+          "15 Din Limit"
+        ],
+        [
+          "⚠️",
+          "Sec 122/130"
+        ]
+      ],
+      "badge_icon": "🏢",
+      "badge_small": "Rule 19 CGST",
+      "badge_big": "APOB Mandatory"
+    },
+    {
+      "type": "text",
+      "tag": "REAL SCENARIO",
+      "title": "Godown Add Kyun Zaroori Hai?",
+      "paras": [
+        "Bohot se business owners sochte hain ki GST number hone par alag se godown declare karne ki zaroorat nahi hoti.",
+        "Lekin CGST Act Section 2(85) ke tehat stock storage ka har location 'Place of Business' maana jaata hai.",
+        "Unregistered godown mein rakhe stock ko tax authorities unaccounted goods maankar notice ya penalty de sakti hain."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "COMPARISON",
+      "title": "Registered vs Unregistered Godown",
+      "cards": [
+        {
+          "label": "Registered APOB",
+          "what": "GST portal par declared premises",
+          "limit_small": "E-Way Bill Status",
+          "limit_big": "Valid Dispatch",
+          "pay_small": "Compliance",
+          "pay_big": "100% Safe"
+        },
+        {
+          "label": "Unregistered Godown",
+          "what": "Bina update stock store karna",
+          "limit_small": "Legal Action",
+          "limit_big": "Sec 122 & 130",
+          "pay_small": "Risk",
+          "pay_big": "Seizure & Penalty"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "HOW TO APPLY",
+      "title": "Godown Add Karne Ke Zaroori Steps",
+      "items": [
+        "Rent agreement aur landlord NOC ready rakhein",
+        "2 mahine se purana electricity bill na ho",
+        "Form GST REG-14 mein Core Amendment file karein",
+        "Godown shuru hone ke 15 din ke andar apply karein"
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "COMMUNITY",
+      "title": "Stay Compliant, Stay Stress-Free",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke saare godowns aur branches GST certificate par update hain?",
+      "source": "Source: CGST Act 2017 & GSTN Advisories. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-17"
+}
