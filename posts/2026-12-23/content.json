@@ -1,0 +1,89 @@
+{
+  "topic": "Form INC-20A Commencement of Business Compliance for Startups",
+  "why_trending": "New startups and private limited companies incorporated in Delhi-NCR frequently miss the mandatory 180-day Form INC-20A filing deadline under Section 10A, attracting steep penalties and risk of strike-off.",
+  "sources": [
+    "https://www.mca.gov.in",
+    "https://www.mca.gov.in/MinistryV2/incorporation_of_company.html"
+  ],
+  "linkedin_post": "Nayi company incorporate kar li, par kya Form INC-20A file karna yaad hai?\n\nDelhi aur Gurugram mein har mahine saikdon nayi Private Limited companies banti hain. Lekin aksar founders ek critical ROC compliance miss kar dete hain — Declaration of Commencement of Business.\n\nCompanies Act, 2013 ke Section 10A ke tehat ye compliance har us company ke liye mandatory hai jisme share capital hoti hai.\n\nImportant baatein jo har founder aur director ko pata honi chahiye:\n\n✔️ 180 Din Ki Deadline: Company incorporation date se 180 dino ke andar Form INC-20A MCA portal par file karna hota hai.\n✔️ Share Capital Deposit: Sabhi subscribers ko apna promised share capital company ke bank account mein transfer karna hota hai, jiska bank statement proof lagana anivarya hai.\n✔️ Professional Certification: Ye form ek practicing Chartered Accountant, CS ya CMA dwara verify aur certify hona zaroori hai.\n✔️ Bhaari Penalty: Time par file na karne par company par ₹50,000 aur har defaulting director par ₹1,000 per day (up to ₹1,00,000) penalty lag sakti hai.\n✔️ Strike-Off Risk: Form file kiye bina company borrowing powers use nahi kar sakti, aur ROC inactive mankar strike-off ki karwayi shuru kar sakta hai.\n\nKya aapne apni nayi company ka bank account khulwa kar INC-20A compliance pura kar liya hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #Startups #CompaniesAct #ROCCompliance #CharteredAccountant",
+  "instagram_caption": "Nayi company incorporate karne ke baad sabse pehla bada compliance kya hai? 🏢\n\nDelhi aur Gurugram mein kayi founders company register toh kar lete hain, par Form INC-20A (Commencement of Business) file karna bhool jate hain.\n\nSection 10A ke tehat incorporation ke 180 dino ke andar ye declaration file karna mandatory hai:\n\n✔️ Har subscriber ko apna share capital company ke bank account mein credit karna hota hai.\n✔️ INC-20A ke saath bank statement proof attach hota hai.\n✔️ Form ko practicing CA, CS ya CMA se certify karwana anivarya hai.\n✔️ Form na bharne par company par ₹50,000 aur directors par ₹1,000 prati din (maximum ₹1,00,000) penalty lag sakti hai.\n✔️ ROC company par inactive hone ke aadhar par strike-off notice bhi bhej sakta hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapki company ka bank account khul kar share capital deposit ho chuka hai?\n\nSource: Ministry of Corporate Affairs (Section 10A, Companies Act, 2013). Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #Startups #CompaniesAct #ROCCompliance #CorporateCompliance #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "STARTUP & ROC COMPLIANCE",
+      "kicker": "FORM INC-20A MANDATE",
+      "title": "Nayi company banayi? Kya *INC-20A* bhool gaye?",
+      "sub": "180 din ke andar Commencement of Business file karna kyu zaroori hai",
+      "chips": [
+        [
+          "🏢",
+          "Pvt Ltd Companies"
+        ],
+        [
+          "⏳",
+          "180 Days Limit"
+        ],
+        [
+          "⚠️",
+          "₹50k+ Penalty"
+        ]
+      ],
+      "badge_icon": "⏳",
+      "badge_small": "Timeline",
+      "badge_big": "180 Days from Inc."
+    },
+    {
+      "type": "text",
+      "tag": "SECTION 10A EXPLAINED",
+      "title": "Form INC-20A Kya Hai Aur Kyun Zaroori Hai?",
+      "paras": [
+        "Companies Act, 2013 ke Section 10A ke mutabik har share capital wali nayi company ko business shuru karne se pehle ye declaration file karna padta hai.",
+        "Isme verify hota hai ki initial subscribers ne apna committed capital company ke bank account mein jama kara diya hai.",
+        "Bina INC-20A file kiye, company legally koi business operation ya borrowing shuru nahi kar sakti."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "COMPLIANCE IMPACT",
+      "title": "Timely Filing vs Default: Kya Asar Padta Hai?",
+      "cards": [
+        {
+          "label": "Timely Filing (Under 180 Days)",
+          "what": "Bank statement proof ke saath professional certification upload hota hai.",
+          "limit_small": "Filing Fee",
+          "limit_big": "Normal ROC Fee",
+          "pay_small": "Business Status",
+          "pay_big": "Fully Active"
+        },
+        {
+          "label": "Default / Missed Deadline",
+          "what": "ROC strike-off notice issue kar sakta hai aur bank borrowing freeze hoti hai.",
+          "limit_small": "Company Fine",
+          "limit_big": "Flat ₹50,000",
+          "pay_small": "Per Director Fine",
+          "pay_big": "₹1,000/Day (Max ₹1L)"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "FOUNDER'S CHECKLIST",
+      "title": "INC-20A File Karne Se Pehle Ye 4 Steps Karein",
+      "items": [
+        "Company ka official current bank account open karwayen.",
+        "Subscribers se exact share capital amount account mein transfer karwayen.",
+        "Proof ke roop mein bank account statement generate karein.",
+        "Practicing CA ya CS se DSC dwara digital certification karwayen."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "STAY COMPLIANT",
+      "title": "Nayi Company Ke Compliances Samay Par Pura Karein",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapki company ka bank account khul kar share capital deposit ho chuka hai?",
+      "source": "Source: MCA (Section 10A, Companies Act, 2013). Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-16"
+}
