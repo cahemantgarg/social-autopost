@@ -1,0 +1,88 @@
+{
+  "topic": "GST Refund Process Revised Rules",
+  "why_trending": "Recent GST refund rule changes and revised application processes have been published, impacting how businesses claim excess tax credit.",
+  "sources": [
+    "https://www.cbic.gov.in",
+    "https://www.gst.gov.in"
+  ],
+  "linkedin_post": "Kya aapka GST refund portal par atak gaya hai ya application me bar-bar deficiency memo aa rahe hain?\n\nHal hi me GST refund rules aur application process ko streamline karne ke liye nayi updates aayi hain. Rohini aur Pitampura ke kayi traders aur Gurugram ke exporters ke liye ye samajhna zaroori hai ki refund jaldi kaise mile.\n\n✔️ Sahi Form Chunein: Export of services ho ya inverted duty structure, RFD-01 ko dhyan se bharein.\n✔️ Matching Ka Dhyan Rakhein: GSTR-3B aur GSTR-2A/2B ka data match hona chahiye taaki mismatch ki wajah se rukaawat na aaye.\n✔️ Deficiency Memo Response: Agar notice aaye, toh time par proper reply aur document submit karein.\n✔️ Bank Account Validation: Ensure karein ki portal par registered bank account active aur PAN-linked ho.\n\nAapke business ko GST refund lene me kya sabse badi dikkat aati hai? Comment me batayein.\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #GST #GSTRefund #CharteredAccountant #TaxUpdate",
+  "instagram_caption": "GST refund process me kuch naye badlaav aaye hain jo har businessman ke liye janana zaroori hain.\n\nAksar choti si galti ya data mismatch ki wajah se GST refunds mahino tak latak jaate hain. Is post me humne bataya hai ki aap apne refund process ko smooth kaise bana sakte hain.\n\n✔️ RFD-01 file karte waqt saare documents aur invoices properly attach karein.\n✔️ GSTR-3B aur GSTR-2B ka ITC data hamesha reconcile karein.\n✔️ Deficiency memo aane par bina der kiye correct clarification upload karein.\n✔️ Portal par registered bank details bilkul up-to-date rakhein.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapko bhi GST refund claim karne me kabhi lamba wait karna pada hai?\n\nSource: CBIC / GSTN. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GST #GSTRefund #TaxCompliance #BusinessTips #CharteredAccountant #GSTUpdates",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST UPDATE",
+      "kicker": "Refund Process Simplified",
+      "title": "GST *Refund* Rules Mein Naye *Badlaav*",
+      "sub": "Janiye kaise milega refund bina kisi rukawat ke",
+      "chips": [
+        [
+          "📦",
+          "RFD-01"
+        ],
+        [
+          "🔄",
+          "Matching"
+        ],
+        [
+          "⚡",
+          "Fast Track"
+        ]
+      ],
+      "badge_icon": "💡",
+      "badge_small": "Important",
+      "badge_big": "GSTN ADVISORY"
+    },
+    {
+      "type": "text",
+      "tag": "REFUND BASICS",
+      "title": "Refund Kyun Atakta Hai?",
+      "paras": [
+        "Bahut se business owners ka GST refund sirf isliye ruk jata hai kyunki GSTR-3B aur GSTR-2B ka data match nahi hota.",
+        "Naye process me portal par validation aur scrutiny aur zyada strict ho gayi hai, isliye pehle se preparation zaroori hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "PROCESS CHECK",
+      "title": "Pehle vs Naya Tareeqa",
+      "cards": [
+        {
+          "label": "Purana Tareeqa",
+          "what": "Manual verification & long delays",
+          "limit_small": "Time",
+          "limit_big": "High",
+          "pay_small": "Status",
+          "pay_big": "Unclear"
+        },
+        {
+          "label": "Naya Process",
+          "what": "System validation & automated checks",
+          "limit_small": "Time",
+          "limit_big": "Faster",
+          "pay_small": "Status",
+          "pay_big": "Transparent"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "KEY STEPS",
+      "title": "Refund Ke Liye Checklist",
+      "items": [
+        "GSTR-3B aur 2B ka data poori tarah match karein",
+        "Sahi category me hi RFD-01 form file karein",
+        "Deficiency memo ka jawab tay samay par dein",
+        "Bank account details portal par verified rakhein"
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "CONCLUSION",
+      "title": "Sahi Documentation Hai Zaroori",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne apna pichhla GST refund successfully claim kar liya hai?",
+      "source": "Source: CBIC / GSTN. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-18"
+}
