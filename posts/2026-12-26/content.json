@@ -1,0 +1,76 @@
+{
+  "topic": "GST Circular on Precision & Legal Standing",
+  "why_trending": "Recent GST circular addresses departmental scrutiny and procedural precision, impacting businesses across Delhi and Gurugram.",
+  "sources": [
+    "https://www.cbic.gov.in",
+    "https://taxguru.in"
+  ],
+  "linkedin_post": "Is hafte tax aur compliance ki duniya mein kya naya aaya? Let's decode the key updates that every business owner in Rohini, Pitampura, and Gurugram must keep on their radar.\n\nRecent departmental circulars have put fresh emphasis on procedural precision, especially regarding documentation and departmental communications.\n\n✔️ Double-check all outward supply details before matching with portal returns.\n✔️ Ensure physical records match digital filings to avoid automated mismatch notices.\n✔️ Keep transporter e-way bill trails updated for all intra-state and inter-state movement.\n✔️ Maintain clear audit trails for every input tax credit claim.\n\nAapke business ko pichle hafte kis tarah ke portal notices ka samna karna pada? Let's discuss in the comments below!\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #GSTUpdate #CharteredAccountant #TaxCompliance #BusinessTips",
+  "instagram_caption": "Is hafte GST aur tax ecosystem mein kya badla? Agar aap Rohini, Pitampura, ya Gurugram mein business chalate hain, toh ye quick recap aapke liye hai. Recent circulars ne compliance precision par aur zor diya hai.\n\n📌 Is hafte ki mukhya baatein:\n✔️ Portal mismatches par departmental scrutiny badh rahi hai\n✔️ E-way bill aur physical inventory ka record ekdam match hona chahiye\n✔️ ITC claims ke liye proper vendor reconciliation zaroori hai\n✔️ Har notice ka timely jawab dena ab pehle se zyada critical hai\n\nPoori jaankari ke liye slides swipe karein 👉\n\nAapke hisab se local businesses ke liye sabse badi compliance challenge kya hai?\n\nSource: CBIC / TaxGuru. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GSTUpdate #TaxCompliance #BusinessOwner #DelhiNCR #CAHemantGarg #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "WEEKLY UPDATE",
+      "kicker": "Is Hafte Kya Badla",
+      "title": "GST & Tax Changes You Must *Know*",
+      "sub": "Key circulars and compliance shifts decoded for businesses in Delhi NCR",
+      "chips": [
+        {
+          "emoji": "📋",
+          "text": "New Circulars"
+        },
+        {
+          "emoji": "⚖️",
+          "text": "Strict Scrutiny"
+        },
+        {
+          "emoji": "📊",
+          "text": "Better Audit"
+        }
+      ],
+      "badge_icon": "📌",
+      "badge_small": "Weekly Recap",
+      "badge_big": "Dec 2026"
+    },
+    {
+      "type": "text",
+      "tag": "TAX UPDATE",
+      "title": "Precision in GST Proceedings",
+      "paras": [
+        "Recent updates focus heavily on procedural accuracy and documentary evidence during departmental audits and notices.",
+        "Traders and service providers in Rohini, Pitampura, and Gurugram must ensure flawless reconciliation between books and portal filings.",
+        "Ignoring minor mismatches can trigger automated scrutiny or demand notices under current guidelines."
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION PLAN",
+      "title": "4 Steps for Safer Compliance",
+      "items": [
+        "Reconcile monthly GSTR-3B with GSTR-2B regularly",
+        "Keep physical delivery challans and e-way bills safely",
+        "Respond to departmental notices well within deadlines",
+        "Maintain proper board resolutions for corporate transactions"
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "LOCAL FOCUS",
+      "title": "What Delhi-NCR Businesses Should Do",
+      "items": [
+        "Check additional godown registrations if operating multiple stores",
+        "Validate vendor GST status before claiming credit",
+        "Review year-end tax positions proactively"
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "FEEDBACK",
+      "title": "Aapse Sawaal",
+      "q_small": "Aapse Sawaal",
+      "question": "Kya aapke business ko haal hi mein kisi GST portal notice ka samna karna pada?",
+      "source": "Source: CBIC Notifications. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-19"
+}
