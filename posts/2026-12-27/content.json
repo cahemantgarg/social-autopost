@@ -1,0 +1,80 @@
+{
+  "topic": "Equity LTCG Tax Harvesting: ₹1.25 Lakh Exemption Rule",
+  "why_trending": "With year-end approaching and taxpayers reviewing portfolio returns, the annual ₹1.25 lakh tax-free LTCG limit under Section 112A offers a 'use-it-or-lose-it' opportunity for retail investors before FY 2026-27 closes.",
+  "sources": [
+    "https://incometaxindia.gov.in",
+    "https://www.incometax.gov.in"
+  ],
+  "linkedin_post": "Mutual funds ya equity shares mein invest karte hain? Ek basic tax rule jo har salaried individual aur retail investor ko zaroor pata hona chahiye.\n\nSection 112A ke mutabiq har financial year mein listed equity shares aur equity mutual funds par ₹1.25 lakh tak ka Long Term Capital Gain (LTCG) bilkul tax-free hota hai.\n\nLekin sabse zaroori baat: yeh benefit \"use it or lose it\" hota hai.\n\n1. Har Saal Ka Fresh Quota: Agar aapne is financial year mein yeh ₹1.25 lakh ka LTCG claim nahi kiya, toh yeh agle saal carry forward nahi hota.\n\n2. Tax Harvesting Ki Strategy: Agar aapke portfolio mein profit hai aur holding period 12 mahine se zyada ho chuka hai, toh aap ₹1.25 lakh tak ka gain book karke turant re-invest kar sakte hain.\n\n3. Cost Basis Step-Up: Aisa karne se aapka purchase price (NAV) badh jaata hai, bina kisi tax payment ke. Future mein jab aap final redemption karenge, toh taxable gain kaafi kam ho jayega.\n\n4. Cautions: Redeem karne se pehle mutual fund ka exit load aur 12 mahine ki holding condition zaroor check karein.\n\nKya aap har financial year mein LTCG tax harvesting ka benefit uthate hain?",
+  "instagram_caption": "Equity mutual funds aur stocks mein invest karte hain? Toh yeh tax rule miss mat kijiye! 📊\n\nIncome Tax Act ke Section 112A ke tehat listed equity aur equity funds par saal ka ₹1.25 lakh tak ka LTCG poori tarah tax-free hota hai. Lekin agar use nahi kiya, toh yeh quota lapse ho jata hai.\n\n✔️ 12 mahine se puraane equity investments par ₹1.25 lakh tak ka profit 100% exempt hai.\n✔️ Is limit ko carry forward karne ka koi provision nahi hai.\n✔️ \"Tax Harvesting\" ke zariye aap gain book karke wapas reinvest kar sakte hain, jisse purchase cost badh jaati hai aur future tax bachta hai.\n✔️ Bas dhyan rahe: exit load aur exact holding period check karna na bhoolein.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne is financial year mein apna ₹1.25 lakh LTCG exemption plan kiya hai?\n\nSource: Income-tax Act, Section 112A. Sirf jaankari ke liye.",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "TAX PLANNING EXPLAINER",
+      "kicker": "Salaried & Retail Investors",
+      "title": "₹1.25 Lakh LTCG: *Use It* Or Lose It?",
+      "sub": "Equity mutual funds aur shares par tax bachaane ka simple rule.",
+      "chips": [
+        "📈 Equity Funds",
+        "⚖️ Sec 112A",
+        "🎯 Zero Tax"
+      ],
+      "badge_icon": "💰",
+      "badge_small": "Annual Exemption",
+      "badge_big": "₹1,25,000 / FY"
+    },
+    {
+      "type": "text",
+      "tag": "BASIC RULE",
+      "title": "Kya Hai Section 112A Ka Rule?",
+      "paras": [
+        "Listed shares aur equity funds ko **12 mahine se zyada** hold karne par LTCG banta hai.",
+        "Har financial year mein **₹1.25 lakh tak ka LTCG tax-free** hota hai. Iske upar gain par **12.5% tax** lagta hai.",
+        "Yeh exemption **har saal fresh** milti hai. Agar is saal use nahi ki, toh **agle saal carry forward nahi** hogi."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "TAX HARVESTING",
+      "title": "Bina Harvesting vs Harvesting Ke Saath",
+      "cards": [
+        {
+          "label": "Scenario A: No Harvesting",
+          "what": "5 saal baad ek saath saara profit book kiya.",
+          "limit_small": "Exemption claim",
+          "limit_big": "Sirf ₹1.25L",
+          "pay_small": "Tax impact",
+          "pay_big": "Zyada LTCG Tax"
+        },
+        {
+          "label": "Scenario B: Tax Harvesting",
+          "what": "Har saal ₹1.25L gain book kiya aur re-invest kiya.",
+          "limit_small": "Exemption claim",
+          "limit_big": "Har Saal ₹1.25L",
+          "pay_small": "Tax impact",
+          "pay_big": "Zero / Minimal Tax"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "PRECAUTIONS",
+      "title": "Harvesting Se Pehle Yeh 4 Baatein Check Karein",
+      "items": [
+        "Holding period pure **12 mahine** se zyada hona zaroori hai.",
+        "Mutual fund scheme ka **exit load** period zaroor verify karein.",
+        "Equity shares par STT aur basic brokerage costs ka dhyan rakhein.",
+        "Same day ya agle din funds ko **re-invest** karna na bhoolein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "TAXPAYER AWARENESS",
+      "title": "Smart Financial Planning",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aap har saal ₹1.25 lakh ki LTCG exemption ka faayda uthate hain?",
+      "source": "Source: Income-tax Act, Section 112A. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-20"
+}
