@@ -1,0 +1,89 @@
+{
+  "topic": "GST E-Way Bill Number Expansion from 1 January 2027",
+  "why_trending": "NIC is transitioning E-Way Bill numbers to a longer digit format from 1 January 2027 due to exhaustion of the 12-digit series, requiring ERP and billing software updates for traders.",
+  "sources": [
+    "https://taxguru.in/goods-and-service-tax/gst-changes-1st-january-2027-rcm-e-invoicing-longer-e-way-bill-numbers.html",
+    "https://ewaybillgst.gov.in"
+  ],
+  "linkedin_post": "Traders aur dispatch teams dhyan dein: 1 January 2027 se E-Way Bill numbering system mein zaroori badlaav ho raha hai.\n\nNIC portal par 12-digit numeric series exhaust hone ke kareeb hai. Isliye 1 January 2027 se E-Way Bill portal longer digit numbers generate karega. Agar aapka accounting software ya ERP sirf 12 digits allow karta hai, toh naye saal mein dispatch gateway par gaadi phas sakti hai.\n\nTraders aur manufacturers ke liye 4 zaroori steps:\n\n✔️ Software Update Check: Tally, Busy, Marg ya custom ERP vendor se confirm karein ki software expanded E-Way Bill numbers accept kar raha hai.\n\n✔️ Dispatch Delay Se Bachav: Sales invoice generate karte waqt agar EWB number save nahi hua, toh goods movement legally halt ho sakta hai.\n\n✔️ Inward Purchase Entry: Suppliers se aane wale naye format ke E-Way Bills aapke purchase register mein bina technical error enter hone chahiye.\n\n✔️ Logistics Team Alert: Dispatch gate aur godown staff ko naye format ki jaankari dein taaki barcode scanning aur verification mein delay na ho.\n\nEk chhota sa software field validation issue supply chain ko disrupt kar sakta hai.\n\nKya aapke billing software vendor ne naya update push kar diya hai?\n\n#GST #EWayBill #DelhiBusiness #Rohini #Pitampura #Gurugram #CharteredAccountant #GSTUpdates",
+  "instagram_caption": "Dispatch rukne se pehle ye technical change zaroor check kar lein! 🚛\n\n1 January 2027 se NIC portal par E-Way Bill numbers ki length expand ho rahi hai, kyunki purani 12-digit series exhaust hone ke kareeb hai.\n\nAgar aap Delhi-NCR mein trading ya manufacturing karte hain, toh ye 3 checks turant karein:\n\n✔️ ERP & Billing Software: Busy, Tally ya Marg ka latest patch update karein taaki naya digit length smoothly accept ho sake.\n✔️ Inward & Outward Register: Purchase aur sales dono entries mein naye EWB number bina validation error ke save ho rahe hain ya nahi, verify karein.\n✔️ Logistics Communication: Delivery challan aur gate pass verification ke liye apni warehouse team ko inform karein.\n\nChhoti si software validation error poori consignment ko raste mein delay kar sakti hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapki accounting software team ne 1st January ke liye system update kar liya hai?\n\nSource: GSTN / NIC Advisory. Sirf jaankari ke liye.\n\n#GST #EWayBill #Delhi #Rohini #Pitampura #Gurugram #DelhiBusiness #CharteredAccountant #SmallBusinessIndia #GSTIndia",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST DISPATCH ALERT",
+      "kicker": "1st January 2027 Se Naya Format",
+      "title": "E-Way Bill System Mein *Bada Badlaav*?",
+      "sub": "Traders aur manufacturers ke liye zaroori technical update",
+      "chips": [
+        [
+          "🚛",
+          "EWB Length Change"
+        ],
+        [
+          "💻",
+          "ERP Software Patch"
+        ],
+        [
+          "📦",
+          "Zero Dispatch Delay"
+        ]
+      ],
+      "badge_icon": "⚠️",
+      "badge_small": "Effective From",
+      "badge_big": "1 Jan 2027"
+    },
+    {
+      "type": "text",
+      "tag": "KYA BADAL RAHA HAI?",
+      "title": "12-Digit Limit Ab Exhaust",
+      "paras": [
+        "NIC portal par crodon E-Way Bills generate hone se 12-digit numeric series khatam ho rahi hai.",
+        "1 January 2027 se portal longer digit E-Way Bill numbers issue karna shuru karega.",
+        "Purane field validation wale accounting software mein ye naya number save nahi hoga."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "SYSTEM COMPARISON",
+      "title": "Purana System vs Naya Format",
+      "cards": [
+        {
+          "label": "31 Dec 2026 Tak",
+          "what": "Standard 12-digit numeric E-Way Bill sequence",
+          "limit_small": "Digit Length",
+          "limit_big": "Fixed 12 Digits",
+          "pay_small": "Software Status",
+          "pay_big": "Old Settings"
+        },
+        {
+          "label": "1 Jan 2027 Se",
+          "what": "Expanded numbering sequence across NIC portal",
+          "limit_small": "Digit Length",
+          "limit_big": "Longer Format",
+          "pay_small": "Software Status",
+          "pay_big": "Patch Mandatory"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION PLAN",
+      "title": "Traders Turant Ye 4 Kaam Karein",
+      "items": [
+        "Billing software vendor se confirm karein ki latest patch lag gaya hai.",
+        "Sales invoice aur purchase inward dono mein entry test karein.",
+        "Godown aur dispatch loading staff ko update ki jaankari dein.",
+        "Transporters se unke software integration ki readiness verify karein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "BUSINESS ADVISORY",
+      "title": "Dispatch Smooth Rakhein",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke accounting software mein naya E-Way Bill update enable ho gaya hai?",
+      "source": "Source: GSTN / NIC Advisory. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-22"
+}
