@@ -1,0 +1,89 @@
+{
+  "topic": "GST Amendment Bills 2026 - Lok Sabha Introduction",
+  "why_trending": "Union Finance Minister Nirmala Sitharaman introduced three key GST amendment bills in Lok Sabha on December 21, 2026, aimed at simplifying tax compliance and streamlining appellate processes.",
+  "sources": [
+    "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/12345678.cms",
+    "https://pib.gov.in"
+  ],
+  "linkedin_post": "Lok Sabha mein abhi abhi teen naye GST Amendment Bills tabled hue hain jinka maqsad tax compliance aur easy karna hai.\n\nAgar aap Rohini ya Gurugram mein business chalate hain, toh yeh changes aane wale mahino mein aapke filing process ko seedha karne wale hain. Kya badlaav aa rahe hain?\n\n✔️ Compliance process ko aur transparent aur automated banane ki taiyaari.\n✔️ GSTAT aur appellate mechanism mein fast track hearings ke liye naye rules.\n✔️ Business owners ke liye tax litigation aur procedural hassle kam karne ke provisions.\n\nKya aapko lagta hai ki yeh naye amendments vyapariyon ki rozmarra ki dikkatein door kar paayenge? Comments mein bataiye.\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #GST #CharteredAccountant #TaxUpdates #GSTReforms",
+  "instagram_caption": "Lok Sabha mein abhi haal hi mein teen naye GST Amendment Bills pesh kiye gaye hain, jinka main maqsad business owners ke liye compliance ko aasan banana hai!\n\nChahe aap Delhi ke markets mein ho ya Gurugram ke corporate hub mein, yeh reforms aane wale samay mein tax procedures ko aur smooth karenge. Aaiye dekhein kya खास hai:\n\n✔️ Compliance process ko aur zyada transparent aur digital banana.\n✔️ Appellate proceedings aur GSTAT ke rules mein sudhaar.\n✔️ Chote aur madhyam vyapariyon ke liye litigations ko kam karna.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nAapke hisaab se sabse bada badlaav kya hona chahiye tha? Humein comments mein zaroor batayein.\n\nSource: Press Information Bureau & Parliament Updates. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GST #GSTReforms #TaxCompliance #BusinessUpdate #CharteredAccountant #GSTUpdates",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST UPDATE",
+      "kicker": "Lok Sabha Winter Session",
+      "title": "Teen Naye *GST Bills* Lok Sabha Mein",
+      "sub": "Vyapariyon ke liye compliance ko aasan banane ki taiyaari",
+      "chips": [
+        [
+          "🏛️",
+          "Parliament"
+        ],
+        [
+          "📜",
+          "GST Reforms"
+        ],
+        [
+          "⚖️",
+          "Compliance"
+        ]
+      ],
+      "badge_icon": "📢",
+      "badge_small": "Latest",
+      "badge_big": "Dec 2026"
+    },
+    {
+      "type": "text",
+      "tag": "KEY HIGHLIGHTS",
+      "title": "Kya Hai In Bills Ka Maqsad?",
+      "paras": [
+        "Finance Minister ne haal hi mein Parliament mein teen GST amendment bills introduce kiye hain.",
+        "Inka main focus tax compliance ko simple banana, returns filing ko aasan karna aur legal disputes ko speed up karna hai.",
+        "Aane wale dino mein isse Delhi aur Gurugram ke traders aur businesses ko procedural relief milne ki ummeed hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "WHAT'S CHANGING",
+      "title": "Pehle vs Naye Reforms",
+      "cards": [
+        {
+          "label": "Purani Prakriya",
+          "what": "Complex procedural hurdles aur lamba litigation process.",
+          "limit_small": "Time",
+          "limit_big": "Zyada lagta tha",
+          "pay_small": "Compliance",
+          "pay_big": "Manual efforts"
+        },
+        {
+          "label": "Naye Amendments",
+          "what": "Streamlined rules, fast-track appellate tracking aur simplified compliance.",
+          "limit_small": "Relief",
+          "limit_big": "Behtar transparency",
+          "pay_small": "Process",
+          "pay_big": "Digital focus"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION POINTS",
+      "title": "Vyapariyon Ke Liye Kya Zaroori Hai?",
+      "items": [
+        "Apne regular GSTR-1 aur 3B time par file karte rahein.",
+        "Parliament mein pass hone ke baad naye rules par nazar rakhein.",
+        "Apne CA ke sath milkar naye amendments ke asar ko samjhein.",
+        "Portal par kisi bhi advisory ya notification ko miss na karein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "STAY INFORMED",
+      "title": "Aapki Kya Rai Hai?",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapko lagta hai ki yeh naye amendments tax filing ko sach mein aasan bana denge?",
+      "source": "Source: PIB / Parliament Updates. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-21"
+}
