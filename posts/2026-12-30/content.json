@@ -1,0 +1,89 @@
+{
+  "topic": "DPT-3 Filing for Director’s Loans",
+  "why_trending": "Recent MCA compliance updates and industry focus on private limited company loans from directors and relatives.",
+  "sources": [
+    "https://www.mca.gov.in",
+    "https://taxguru.in"
+  ],
+  "linkedin_post": "Kya aapki private limited company ne Director ya unke relatives se loan liya hai? Yeh compliance skip mat karna.\n\nRohini aur Pitampura ke bohot se startup founders aur company owners Director loan ke rules mein confuse ho jaate hain. Jab company apne directors se unsecured loan ya advance leti hai, toh uski reporting ROC ke paas properly honi chahiye.\n\n✔️ Form DPT-3 mein saare particulars of deposits ya non-deposit loans ki details file karni padti hain.\n✔️ Agar director ne apna personal fund company ko diya hai aur woh exempt category mein aata hai, tab bhi proper disclosure zaroori hai.\n✔️ Non-compliance par heavy penalties aur compounding complications ho sakti hain.\n✔️ Apne auditor ke sath year-end books match karke timely filing ensure karein.\n\nKya aapki company ne is saal directors se koi financial assistance ya loan liya hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #MCA #CompanyLaw #CharteredAccountant #Startups",
+  "instagram_caption": "Kya aapki company ne Directors ya relatives se loan liya hai? 🚨\n\nPrivate limited companies aur startups aksar apne directors se funds borrow karte hain. Lekin iski proper ROC reporting na hone par penalties lag sakti hain.\n\n✔️ Form DPT-3 ke rules ko dhyan se samjhein.\n✔️ Director loan aur unsecured loan ki category verify karein.\n✔️ Exempted loans ke liye bhi proper declarations zaroori hain.\n✔️ Annual compliance calendar mein ise miss na karein.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne is financial year apni company mein Director loan ki entries properly report ki hain?\n\nSource: Ministry of Corporate Affairs rules. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #MCACompliance #CompanyLaw #Startups #BusinessOwners #CharteredAccountant #TaxUpdates",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "COMPANY LAW ALERT",
+      "kicker": "MCA COMPLIANCE",
+      "title": "Director *Loan* Par Kya Hai *Rule*?",
+      "sub": "Private limited companies ke liye zaroori update",
+      "chips": [
+        {
+          "emoji": "🏢",
+          "label": "Pvt Ltd"
+        },
+        {
+          "emoji": "📝",
+          "label": "DPT-3"
+        },
+        {
+          "emoji": "⚠️",
+          "label": "ROC Check"
+        }
+      ],
+      "badge_icon": "📋",
+      "badge_small": "Compliance",
+      "badge_big": "Mandatory"
+    },
+    {
+      "type": "text",
+      "tag": "BASICS",
+      "title": "Director Loan Kya Hota Hai?",
+      "paras": [
+        "Jab koi director apni private limited company ko personal savings se loan ya advance deta hai, toh use company books mein record kiya jata hai.",
+        "MCA rules ke mutabiq, aise non-deposit loans ki proper reporting annual filings mein honi chahiye taaki transparency bani rahe.",
+        "Har company owner ko yeh pata hona chahiye ki kaunsa loan deposit ki category mein aata hai aur kaunsa exempt hota hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "COMPARISON",
+      "title": "Exempt vs Non-Exempt Loans",
+      "cards": [
+        {
+          "label": "Exempted Loan",
+          "what": "Director ke personal funds se liya gaya loan",
+          "limit_small": "Declaration",
+          "limit_big": "Required",
+          "pay_small": "Safe",
+          "pay_big": "Compliant"
+        },
+        {
+          "label": "Public Deposit",
+          "what": "Bahari logo se ya non-director sources se funding",
+          "limit_small": "Strict",
+          "limit_big": "Rules",
+          "pay_small": "High",
+          "pay_big": "Risk"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "CHECKLIST",
+      "title": "4 Zaroori Steps",
+      "items": [
+        "Director loan agreement proper maintain karein",
+        "Bank statement se fund trail verify karein",
+        "Auditor ke sath books match karein",
+        "Due date par Form DPT-3 file karein"
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SUMMARY",
+      "title": "Sahi Jaankari Rakhein",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapki company mein director loan ki entries properly maintained hain?",
+      "source": "Source: Ministry of Corporate Affairs. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-23"
+}
