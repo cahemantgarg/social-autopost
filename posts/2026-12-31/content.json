@@ -1,0 +1,89 @@
+{
+  "topic": "GSTR-2A vs 3B ITC Mismatch and Section 74 Notices",
+  "why_trending": "Appellate authorities and GSTAT benches recently reiterated that mere ITC discrepancies between GSTR-2A/2B and GSTR-3B cannot automatically justify Section 74 (fraud/suppression) notices without concrete proof.",
+  "sources": [
+    "https://taxguru.in/goods-and-service-tax/gstat-pune-section-74-invocation-gstr-3b-9-2a-itc-mismatch-cases.html",
+    "https://www.cbic.gov.in"
+  ],
+  "linkedin_post": "Kuch din pehle ek business owner ek Show Cause Notice lekar office aaye.\n\nUnhone pareshani me bataya: \"Sir, supplier ne apna return late bhara, par GST officer ne seedha Section 74 ke tehat Fraud aur Suppression of Facts ka notice bhej diya!\"\n\nGSTR-3B aur GSTR-2A/2B me ITC mismatch hona trading business me kaafi common hai. Lekin kya har mathematical difference \"fraud\" hota hai?\n\nKanoon aur Appellate Benches ka ispar rukh bilkul saaf hai:\n\n1. Section 73 vs 74 ka farq: Section 73 normal discrepancies aur bona fide errors ke liye hota hai. Section 74 tabhi invoke ho sakta hai jab taxpayer ka fraud ya deliberate tax evasion ka irada saabit ho.\n\n2. Data portal par publicly available hai: GSTR-3B aur GSTR-2A dono portal par record me rehte hain. Jab records department ke samne hain, toh use \"suppression of facts\" kehna legally tikta nahi hai.\n\n3. Department par onus of proof: Courts aur GSTAT ne spasht kiya hai ki sirf mismatch ke aadhar par Section 74 nahi lagaya ja sakta, jab tak officer ke paas fake billing ya willful evasion ka thos saboot na ho.\n\n4. Ghabrane ke bajaye facts rakhein: Agar aapke paas genuine tax invoice, goods transit ka proof (e-way bill/bilty) aur proper bank payment trail hai, toh strong factual submission se clarity mil sakti hai.\n\nAapke trade me kya kabhi supplier ki laparwahi ki wajah se aisa mismatch notice aaya hai? Comments me zaroor batayein!\n\n#GST #GSTNotice #InputTaxCredit #DelhiBusiness #Gurugram #Rohini #Pitampura #CharteredAccountant",
+  "instagram_caption": "Ek business owner office aaye aur unke haath me Section 74 ka GST Notice tha... 📄⚠️\n\nKaran sirf itna tha ki unke GSTR-3B ka Input Tax Credit (ITC) supplier ke GSTR-2A se match nahi ho raha tha. Officer ne ise 'suppression of facts' maankar 100% penalty demand kar di.\n\nLekin kanooni taur par sthiti aisi nahi hai:\n\n✔️ Section 73 normal discrepancies ke liye hota hai, jabki Section 74 sirf deliberate fraud ke case me lagta hai.\n✔️ GSTR-2A aur 3B ka data GST portal par open hota hai; is mismatch ko 'facts chhupana' nahi kaha ja sakta.\n✔️ GSTAT aur High Courts ka faisla hai ki bina fraud proof ke sirf mismatch par Section 74 invoke nahi ho sakta.\n✔️ Valid tax invoice, e-way bill aur banking proof ke saath factual reply dena sabse zaroori kadam hai.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapko bhi kabhi supplier ki galti ki wajah se GST mismatch notice mila hai?\n\nSource: CGST Act & Recent Appellate Rulings. Sirf jaankari ke liye.\n\n#GST #GSTNotice #InputTaxCredit #Delhi #Gurugram #Rohini #Pitampura #DelhiBusiness #TaxCompliance #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST NOTICE ALERT",
+      "kicker": "CLIENT STORY",
+      "title": "ITC mismatch par seedha *Fraud* ka notice?",
+      "sub": "GSTR-2A vs 3B difference par Section 74 kyu nahi lagta?",
+      "chips": [
+        [
+          "📋",
+          "ITC Mismatch"
+        ],
+        [
+          "⚖️",
+          "Sec 73 vs 74"
+        ],
+        [
+          "🛡️",
+          "Legal Rights"
+        ]
+      ],
+      "badge_icon": "⚠️",
+      "badge_small": "Dispute Law",
+      "badge_big": "Section 74"
+    },
+    {
+      "type": "text",
+      "tag": "CASE STUDY",
+      "title": "Office Me Aayi Ek Pareshani",
+      "paras": [
+        "Ek local trader ko GST notice mila jisme 100% penalty ke sath Section 74 ke allegations the.",
+        "Wajah thi FY 2018-19 ke GSTR-3B aur supplier ke GSTR-2A me ITC ka antar.",
+        "Lekin kya clerical mismatch ko kanoonan 'fraud ya suppression' maana ja sakta hai?"
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "KANOON KYA KEHTA HAI",
+      "title": "Section 73 vs Section 74",
+      "cards": [
+        {
+          "label": "Section 73 (General)",
+          "what": "Clerical mistake, bona fide dispute ya normal delay",
+          "limit_small": "Penalty Limit",
+          "limit_big": "10% of Tax",
+          "pay_small": "Requirement",
+          "pay_big": "No Fraud Intent"
+        },
+        {
+          "label": "Section 74 (Severe)",
+          "what": "Deliberate fraud, will-ful misstatement, evasion",
+          "limit_small": "Penalty Limit",
+          "limit_big": "100% of Tax",
+          "pay_small": "Requirement",
+          "pay_big": "Proof of Fraud"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "GSTAT & COURTS",
+      "title": "Kanooni Niyam aur Bachav",
+      "items": [
+        "GSTR-2A aur 3B portal par hote hain, isliye ye 'suppression' nahi hai.",
+        "Sirf mathematical mismatch se deliberate evasion saabit nahi hota.",
+        "Department ko Section 74 lagane ke liye solid proof dena hota hai.",
+        "Tax invoice, proof of goods aur bank payment record hamesha sambhal kar rakhein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "AWARENESS",
+      "title": "Sahi Reply Zaroori Hai",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke trade me kabhi supplier ki galti se ITC notice aaya hai?",
+      "source": "Source: CGST Act, 2017 & Recent Appellate Rulings. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-24"
+}
