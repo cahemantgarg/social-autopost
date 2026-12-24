@@ -1,0 +1,79 @@
+{
+  "topic": "Employee PF & ESI Late Deposit: Myth vs Fact on Tax Disallowance",
+  "why_trending": "CBDT recently authorised income-tax data sharing with EPFO, increasing automated tax disallowances under Section 36(1)(va) for businesses depositing employee contributions after the 15th.",
+  "sources": [
+    "https://incometaxindia.gov.in",
+    "https://www.epfindia.gov.in"
+  ],
+  "linkedin_post": "Myth: \"Salary se kata Employee PF agar ITR filing date se pehle jama kar diya, toh tax expense mil jayega.\"\n\nFact: Bilkul nahi! Ek din ki deri bhi poore deduction ko permanently cancel kar deti hai.\n\nDelhi-NCR ke business owners aur employers ke beech yeh sabse bada misconception hai:\n\n✔️ 1. Employer vs Employee PF alag hain: Employer ka apna share Section 43B ke tehat ITR filing date tak jama ho sakta hai. Lekin employee ki salary se kata PF/ESI share Section 36(1)(va) ke tehat aata hai.\n\n✔️ 2. Strict 15th due date: Employee contribution agle mahine ki 15 tarikh tak EPF/ESI portal par credit hona anivarya hai. Agar 16th ko bhi payment hui, toh woh kharcha income tax me disallow ho jata hai.\n\n✔️ 3. Double loss: Ek taraf aapne employee ka PF pocket se jama kiya, doosri taraf CPC intimation (Section 143(1)) me us amount ko income me jod kar 30% tax + interest charge kar diya jata hai.\n\n✔️ 4. Direct CBDT-EPFO data sync: Ab department ke paas challan deposit dates ka direct digital access hai, isliye manual escape bilkul sambhav nahi hai.\n\nKya aapki accounts team har mahine 15 tarikh se pehle PF/ESI challan clear karti hai?\n\n#IncomeTax #PFDeposit #DelhiBusiness #Gurugram #Rohini #Pitampura #TaxCompliance #CharteredAccountant",
+  "instagram_caption": "Employee ka PF late jama kiya toh tax bach jayega? Yeh sabse bada myth hai! ❌\n\nKaafi employers sochte hain ki ITR file hone se pehle PF jama kar denge toh chalega. Lekin income tax rules bilkul saaf hain:\n\n✔️ Employee Share (Sec 36(1)(va)): Salary se kata paisa agle mahine ki 15 tarikh tak EPFO me credit hona zaroori hai. 1 din ki deri par bhi permanent disallowance lagti hai.\n✔️ Employer Share (Sec 43B): Company ka hissa ITR due date tak jama karne par deduction milta hai.\n✔️ Automated CPC Notices: CBDT aur EPFO ke system sync hone se late deposit par seedha tax demand generate hota hai.\n✔️ Permanent Disallowance: Yeh kharcha future years me bhi claim nahi ho sakta.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapki payroll team 15 tarikh se pehle PF challan generate kar leti hai?\n\nSource: Income-tax Act, 1961 / 2025 & CBDT Orders. Sirf jaankari ke liye.\n\n#IncomeTax #PFDeposit #TaxUpdate #Gurugram #Delhi #Rohini #Pitampura #DelhiBusiness #CharteredAccountant #PayrollCompliance",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "MYTH VS FACT",
+      "kicker": "EMPLOYEE PF & TAX DISALLOWANCE",
+      "title": "Late PF deposit par *tax deduction* milega?",
+      "sub": "Ek din ki deri aur poora expense disallow!",
+      "chips": [
+        "🗓️ 15th Due Date",
+        "⚖️ Sec 36(1)(va)",
+        "⚠️ No Relaxation"
+      ],
+      "badge_icon": "⚠️",
+      "badge_small": "Strict Cutoff",
+      "badge_big": "15th Every Month"
+    },
+    {
+      "type": "text",
+      "tag": "COMMON MISCONCEPTION",
+      "title": "Kyun hota hai itna bada confusion?",
+      "paras": [
+        "Business owners sochte hain ki audit ya ITR due date se pehle PF deposit kar diya toh tax me relief mil jayega.",
+        "Lekin income tax law employer contribution aur employee contribution ko do alag nazariye se dekhta hai.",
+        "Employee ki salary se kata hissa trust money maana jata hai, jisme delay bilkul allow nahi hai."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "LAW COMPARISON",
+      "title": "Employer Share vs Employee Share",
+      "cards": [
+        {
+          "label": "Employer Share",
+          "what": "Company ka apna PF hissa",
+          "limit_small": "Governing Section",
+          "limit_big": "Section 43B",
+          "pay_small": "Allowed if paid by",
+          "pay_big": "ITR Due Date"
+        },
+        {
+          "label": "Employee Share",
+          "what": "Salary se kata PF hissa",
+          "limit_small": "Governing Section",
+          "limit_big": "Sec 36(1)(va)",
+          "pay_small": "Strict Cutoff Date",
+          "pay_big": "15th Next Month"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION POINTS",
+      "title": "Tax Demand se bachne ke 3 golden rules",
+      "items": [
+        "Salary banne ke turant baad 12-13 tarikh tak PF challan clear karein.",
+        "Bank holiday ya gateway delay ke liye last day ka intezar na karein.",
+        "Late deposit par ITR me expense claim na karein taaki penalty na lage."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "FEEDBACK",
+      "title": "Payroll Compliance Alert",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke business me PF/ESI deposit 15 tarikh se pehle complete ho jata hai?",
+      "source": "Source: Section 36(1)(va) & CBDT-EPFO Data Framework. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-25"
+}
