@@ -1,0 +1,87 @@
+{
+  "topic": "Simple Explainer on Salaried Tax Exemptions",
+  "why_trending": "Sunday simple explainer for salaried people and families on tax saving exemptions and allowances.",
+  "sources": [
+    "https://incometaxindia.gov.in"
+  ],
+  "linkedin_post": "Sunday hai, toh aaiye baat karte hain kuch aasan si cheezon ki jo har salaried employee ko pata honi chahiye.\n\nJab hum tax planning ki baat karte hain, toh kai baar hum kuch basic allowances aur exemptions miss kar dete hain jo salary structure ka hissa hoti hain.\n\nYe baatein dhyaan rakhne jaisi hain:\n\n✔️ House Rent Allowance (HRA) claim karne ke liye rent receipt aur agreement ka sahi hona zaroori hai.\n✔️ Standard deduction aur chapter VI-A ke deductions proper proof submission par hi milte hain.\n✔️ Local conveyance aur medical reimbursement ke rules ko salary slip me check karna faydemand hota hai.\n\nKya aapne is saal apni salary structure me tax-saving allowances ko theek se optimize kiya hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #IncomeTax #Salaried #TaxPlanning #CharteredAccountant",
+  "instagram_caption": "Sunday ke din aaiye samajhte hain kuch aasan baatein jo har salaried employee ke liye tax saving me madad kar sakti hain.\n\nSalaried taxpayers ke liye ye points samajhna zaroori hai:\n\n✔️ HRA aur rent receipts ka sahi management\n✔️ Standard deduction aur legal exemptions\n✔️ Salary structure optimization ka tareeqa\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapne is saal apni salary structure me tax exemptions ko check kiya hai?\n\nSource: Income Tax Department. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #IncomeTax #Salary #TaxSaving #PersonalFinance #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "SUNDAY EXPLAINER",
+      "kicker": "Salaried Tax Saving",
+      "title": "Salaried Logon Ke Liye *Tax Saving* Ke Aasan *Funde*",
+      "sub": "Apni salary structure aur allowances ko samajhne ka aasan tareeqa.",
+      "chips": [
+        [
+          "💼",
+          "Salary"
+        ],
+        [
+          "🏡",
+          "HRA"
+        ],
+        [
+          "📊",
+          "Exemptions"
+        ]
+      ],
+      "badge_icon": "💡",
+      "badge_small": "Tax Guide",
+      "badge_big": "Salaried"
+    },
+    {
+      "type": "text",
+      "tag": "BASIC CONCEPT",
+      "title": "Salary Structure Ko Samajhein",
+      "paras": [
+        "Har salaried employee ki income me basic salary, HRA, aur kuch special allowances shamil hote hain.",
+        "Agar aap rent par rehte hain, toh HRA exemption claim karne ke liye rent receipts aur valid agreement hona zaroori hai.",
+        "Apni employer se milne wale components ko samajhkar aap apni taxable income ko behtar tarike se manage kar sakte hain."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "OPTIONS",
+      "title": "Old Regime vs New Regime Basics",
+      "cards": [
+        {
+          "label": "Old Regime",
+          "what": "Traditional deductions",
+          "limit_small": "80C, 80D",
+          "limit_big": "HRA / LTA",
+          "pay_small": "Itemised",
+          "pay_big": "Proofs needed"
+        },
+        {
+          "label": "New Regime",
+          "what": "Lower tax slabs",
+          "limit_small": "Standard Deduction",
+          "limit_big": "No major deductions",
+          "pay_small": "Simple filing",
+          "pay_big": "Flat rates"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "CHECKLIST",
+      "title": "Aapko Kya Check Karna Chahiye?",
+      "items": [
+        "Apni monthly pay slip ke har component ko dhyan se padhein.",
+        "Rent paid hone par HRA ke liye landlord ka PAN aur receipts rakhein.",
+        "Standard deduction aur other exemptions ka poora dhyan rakhein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "AAPSE SAWAAL",
+      "title": "Sawaal",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapne is financial year me apni tax regime select kar li hai?",
+      "source": "Source: Income Tax Department. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-27"
+}
