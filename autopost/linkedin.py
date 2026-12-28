@@ -1,4 +1,4 @@
-"""Publish a text post on your personal LinkedIn profile via the official API.
+"""Publish a post (text + the day's slides) on your personal LinkedIn profile via the official API.
 
 Needs: LINKEDIN_ACCESS_TOKEN (scopes: openid profile w_member_social).
 The token lasts 60 days — run tools/get_linkedin_token.py again to renew it.
@@ -46,10 +46,39 @@ def _person_urn(token):
     return "urn:li:person:" + r.json()["sub"]
 
 
-def post(text: str) -> str:
+def _headers(token):
+    return {"Authorization": f"Bearer {token}", "LinkedIn-Version": _version(),
+            "X-Restli-Protocol-Version": "2.0.0", "Content-Type": "application/json"}
+
+
+def _upload_image(token, owner, path):
+    """Upload one slide to LinkedIn and return its image URN."""
+    r = requests.post("https://api.linkedin.com/rest/images?action=initializeUpload",
+                      headers=_headers(token), json={"initializeUploadRequest": {"owner": owner}}, timeout=30)
+    if r.status_code >= 300:
+        raise RuntimeError(f"image init {r.status_code}: {r.text[:200]}")
+    v = r.json()["value"]
+    with open(path, "rb") as f:
+        up = requests.put(v["uploadUrl"], data=f.read(), headers={"Authorization": f"Bearer {token}"}, timeout=60)
+    if up.status_code >= 300:
+        raise RuntimeError(f"image upload {up.status_code}")
+    return v["image"]
+
+
+def _upload_all(token, owner, images):
+    """All slides or none: any problem returns [] so the post still goes out as text."""
+    try:
+        return [_upload_image(token, owner, p) for p in images]
+    except Exception as e:
+        print(redact(f"LinkedIn slides upload nahi hui, sirf text jayega: {e}"))
+        return []
+
+
+def post(text: str, images=(), alt: str = "") -> str:
     token = os.environ["LINKEDIN_ACCESS_TOKEN"]
+    author = _person_urn(token)
     body = {
-        "author": _person_urn(token),
+        "author": author,
         "commentary": _little_text(text),
         "visibility": "PUBLIC",
         "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [],
@@ -57,11 +86,23 @@ def post(text: str) -> str:
         "lifecycleState": "PUBLISHED",
         "isReshareDisabledByAuthor": False,
     }
-    r = requests.post(
-        "https://api.linkedin.com/rest/posts",
-        headers={"Authorization": f"Bearer {token}", "LinkedIn-Version": _version(),
-                 "X-Restli-Protocol-Version": "2.0.0", "Content-Type": "application/json"},
-        json=body, timeout=60)
+    urns = _upload_all(token, author, images)
+    if len(urns) == 1:
+        body["content"] = {"media": {"id": urns[0], "altText": alt[:300]}}
+    elif urns:
+        body["content"] = {"multiImage": {"images": [
+            {"id": u, "altText": f"{alt[:280]} - slide {i}"} for i, u in enumerate(urns, 1)]}}
+
+    def send():
+        return requests.post("https://api.linkedin.com/rest/posts", headers=_headers(token), json=body, timeout=60)
+
+    r = send()
+    # Retry as text only when LinkedIn clearly rejected the slides (400/422). Never after a timeout or 5xx:
+    # the post may already be live, and a retry would publish it twice.
+    if "content" in body and r.status_code in (400, 422):
+        print(redact(f"LinkedIn ne slides wali post nahi li ({r.status_code}: {r.text[:200]}), sirf text bhej rahe hain"))
+        del body["content"]
+        r = send()
     if r.status_code >= 300:
         raise RuntimeError(redact(f"LinkedIn error {r.status_code}: {r.text[:500]}"))
     post_id = r.headers.get("x-restli-id", "")

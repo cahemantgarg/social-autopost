@@ -362,7 +362,8 @@ def publish():
                 entry["linkedin"] = "DRY_RUN"
             else:
                 from . import linkedin
-                entry["linkedin"] = linkedin.post(content["linkedin_post"])
+                slides = [day_dir(TODAY) / f"slide{i}.jpg" for i in range(1, len(content["slides"]) + 1)]
+                entry["linkedin"] = linkedin.post(content["linkedin_post"], slides, content["topic"])
             report.append(f"✅ LinkedIn: {entry['linkedin']}")
         except Exception as e:
             errors.append(redact(f"❌ LinkedIn fail: {e}"))
