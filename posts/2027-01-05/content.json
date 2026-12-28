@@ -1,0 +1,80 @@
+{
+  "topic": "Protecting Buyer ITC Against Supplier Defaults",
+  "why_trending": "Finance Minister announced a panel to protect bona fide buyers from losing Input Tax Credit when suppliers fail to deposit GST.",
+  "sources": [
+    "https://www.business-standard.com/economy/news/panel-to-suggest-ways-to-protect-buyers-tax-credit-nirmala-sitharaman-124122400977_1.html",
+    "https://cbic-gst.gov.in"
+  ],
+  "linkedin_post": "Trader ne supplier ko bill aur GST ka poora payment bank se diya — phir bhi tax notice buyer ko kyu milta hai?\n\nDelhi-NCR ke commercial aur wholesale markets jaise Rohini, Pitampura, Sadar Bazar aur Gurugram ke traders ke samne yeh ek bohot badi practical problem hai.\n\nGST kanoon ke Section 16(2)(c) ke mutabik buyer ko ITC tabhi milta hai jab supplier ne sach mein woh tax government ko jama kar diya ho. Agar vendor ne GSTR-3B file nahi kiya ya default kiya, toh tax department buyer se ITC reverse karne aur interest mangne lagta hai.\n\nIs dikkat ko dekhte hue government ne genuine buyers ke tax credit ko protect karne ke liye ek panel banane ka kadam uthaya hai. Lekin tab tak har trader ko apni taraf se yeh savdhaniyan zaroor baratni chahiye:\n\n1. GSTR-2B Matching: Vendor ko payment clear karne se pehle confirm karein ki bill GSTR-2B mein reflect ho raha hai.\n2. Filing Track Check: GST portal par 'Search Taxpayer' use karke vendor ka pichhla 6 mahine ka return filing track record dekhein.\n3. Indemnity Clause: Purchase terms mein clear likhein ki vendor ke tax default ka loss vendor se hi vasool kiya jayega.\n4. Solid Audit Trail: E-way bill, transport bilty, delivery receipt aur bank statement ka proper documentation rakhein.\n\nKya aapke business mein bhi kisi vendor ke non-filing ki wajah se ITC reconcile karne mein pareshani aayi hai?\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #GST #InputTaxCredit #CharteredAccountant #TaxCompliance",
+  "instagram_caption": "Supplier ne tax jama nahi kiya, toh buyer ka ITC khatre mein kyu? ⚠️\n\nTraders aur shop owners ke liye yeh roz ki pareshani hai: aapne genuine purchase kiya, payment bank se kiya, par supplier ne GSTR-3B file nahi kiya. Section 16(2)(c) ke tehat department buyer ko ITC reversal ka notice bhej deta hai.\n\nFinance Ministry is par genuine buyers ko relief dene ke liye solutions par kaam kar rahi hai, par tab tak aapko yeh 4 steps zaroor lene chahiye:\n\n✔️ GSTR-2B mein invoice dikhne ke baad hi GST release karein\n✔️ GST portal par vendor ka filing status track karein\n✔️ PO mein tax indemnity clause shamil karein\n✔️ Bilty aur bank payment proof sambhal kar rakhein\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapke saath kabhi aisa hua hai ki supplier ke default se aapka ITC fas gaya ho? Comments mein batayein.\n\nSource: CGST Act, 2017 & Official GST Updates. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #GST #InputTaxCredit #BusinessTips #TradersOfIndia #DelhiTraders #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "TRADER GST ALERT",
+      "kicker": "Practical Problem & Solution",
+      "title": "Supplier Ne GST Nahi Bhara Toh *Aapka ITC Block?*",
+      "sub": "Traders aur shop owners ke liye zaroori guidance",
+      "chips": [
+        "⚠️ Section 16(2)(c)",
+        "📄 GSTR-2B Rule",
+        "🛡️ Buyer Protection"
+      ],
+      "badge_icon": "🛡️",
+      "badge_small": "GST UPDATE",
+      "badge_big": "BUYER ITC SAFETY"
+    },
+    {
+      "type": "text",
+      "tag": "THE PROBLEM",
+      "title": "Pura Paisa Diya, Phir Bhi Notice?",
+      "paras": [
+        "Traders supplier ko bill aur GST ka payment bank se karte hain, par vendor agar GSTR-3B mein tax na bhare, toh dikkat buyer ko hoti hai.",
+        "GST Section 16(2)(c) ke tahat tax department buyer se ITC reverse karwane ka notice bhej deta hai, jo genuine business ke liye bada bojh hai.",
+        "Haliye updates ke mutabik government ek panel bana rahi hai jo genuine buyers ke ITC ko protect karne ke measures tay karegi."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "TWO APPROACHES",
+      "title": "Bina Check vs Smart Purchase",
+      "cards": [
+        {
+          "label": "Risky Buying",
+          "what": "Bina 2B dekhe vendor ko pura payment release karna",
+          "limit_small": "Portal Check",
+          "limit_big": "Zero Tracking",
+          "pay_small": "Risk Factor",
+          "pay_big": "ITC Reversal Notice"
+        },
+        {
+          "label": "Safe Buying",
+          "what": "GSTR-2B reconciliation ke baad payment clearance",
+          "limit_small": "Portal Check",
+          "limit_big": "Monthly GSTR-2B",
+          "pay_small": "Risk Factor",
+          "pay_big": "100% ITC Protected"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION STEPS",
+      "title": "4 Steps: Apna ITC Kaise Bachayein?",
+      "items": [
+        "Purchase invoice GSTR-2B mein aane ke baad hi payment release karein.",
+        "GST portal par vendor ka return filing history niyamit check karein.",
+        "Purchase agreement mein tax loss indemnity clause zaroor shamil karein.",
+        "E-Way bill, bilty aur bank payment trail ka poora record maintain karein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "COMMUNITY POLL",
+      "title": "Smart Tax Practices",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke saath kabhi aisa hua hai ki supplier ke default ki wajah se aapka ITC fas gaya ho? Comments mein batayein.",
+      "source": "Source: CGST Act, 2017 & Official GST Updates. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-29"
+}
