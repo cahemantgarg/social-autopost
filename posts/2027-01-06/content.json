@@ -1,0 +1,88 @@
+{
+  "topic": "Consolidated Financial Statements and ROC Compliance for Companies",
+  "why_trending": "Recent ROC penalties on incorrect CFS applicability declarations under the Companies Act have brought the spotlight back on annual filing compliance for companies.",
+  "sources": [
+    "https://taxguru.in/company-law/incorrect-cfs-applicability-declaration-in-aoc-4-roc-imposes-20000-penalty.html",
+    "https://mca.gov.in"
+  ],
+  "linkedin_post": "Kya aapki company ya startup ko Consolidated Financial Statements (CFS) prepare karni padti hai? 🏢\n\nHaal hi mein ROC (Registrar of Companies) ne AOC-4 filing mein galat CFS applicability declaration dene par strict penalties lagayi hain. Agar aapki company ki koi subsidiary, associate ya joint venture hai, toh yeh compliance bahot zaroori hai.\n\n✔️ Subsidiary ya associate company hone par CFS mandatory hai.\n✔️ AOC-4 form bharte waqt applicability ka status dhyan se check karein.\n✔️ Non-compliance ya incorrect declaration par heavy penalties lag sakti hain.\n✔️ Auditor notes aur accounting standards ko strictly follow karein.\n\nAapki company ke annual filings mein consolidation rules kaise apply hote hain? Comments mein batayein!\n\n#Rohini #Pitampura #DelhiBusiness #Gurugram #CompanyLaw #ROC #CharteredAccountant #Startups",
+  "instagram_caption": "Company filings ke dauran ek choti si galti bhi penalty ka karan ban sakti hai! ⚠️\n\nHaal hi mein ROC ne AOC-4 mein galat Consolidated Financial Statements (CFS) declaration par penalties impose ki hain. Agar aapki company ki subsidiaries ya associates hain, toh yeh update aapke liye hai.\n\n✔️ Subsidiary ya associate hone par CFS preparation zaroori hai.\n✔️ Form AOC-4 me sahi applicability select karein.\n✔️ Galat declaration par heavy penalties ka risk hota hai.\n✔️ Har accounting standard ki compliance time par karein.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nAapki company ke annual filings mein consolidation rules kaise apply hote hain?\n\nSource: MCA / TaxGuru. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #CompanyLaw #ROC #Startups #BusinessCompliance #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "COMPANY LAW",
+      "kicker": "ROC Compliance Alert",
+      "title": "AOC-4 mein *CFS* ki galti pad sakti hai *bhaari*!",
+      "sub": "Consolidated Financial Statements rules aur penalties ko samjhein.",
+      "chips": [
+        {
+          "emoji": "🏢",
+          "label": "Companies"
+        },
+        {
+          "emoji": "⚠️",
+          "label": "ROC Penalties"
+        },
+        {
+          "emoji": "📊",
+          "label": "AOC-4 Filing"
+        }
+      ],
+      "badge_icon": "🏛️",
+      "badge_small": "Compliance",
+      "badge_big": "CFS Rules"
+    },
+    {
+      "type": "text",
+      "tag": "ROC UPDATE",
+      "title": "Consolidated Financial Statements (CFS) Kya Hain?",
+      "paras": [
+        "Agar aapki company ki koi subsidiary, associate ya joint venture company hai, toh Companies Act ke antargat standalone financial statements ke sath CFS bhi file karni hoti hai.",
+        "Haal hi mein ROC ne dekha hai ki kai companies AOC-4 form mein galat CFS applicability declaration de deti hain, jisse penalty lag sakti hai."
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "CHECKLIST",
+      "title": "AOC-4 Filing Se Pehle Dhyaan Rakhein",
+      "items": [
+        "Check karein ki subsidiary ya associate company exist karti hai ya nahi.",
+        "Accounting standards ke mutabik consolidation requirement verify karein.",
+        "Form AOC-4 me applicability ka status bilkul sahi select karein.",
+        "Auditors ke sath financial data ki thorough verification karwayein."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "COMPARE",
+      "title": "Sahi vs Galat Declaration",
+      "cards": [
+        {
+          "label": "Correct Filing",
+          "what": "Proper CFS Disclosure",
+          "limit_small": "Timely",
+          "limit_big": "Compliant",
+          "pay_small": "Zero",
+          "pay_big": "Penalty"
+        },
+        {
+          "label": "Incorrect Filing",
+          "what": "Wrong Applicability",
+          "limit_small": "Risky",
+          "limit_big": "Default",
+          "pay_small": "20K+",
+          "pay_big": "Fine"
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SUMMARY",
+      "title": "Aapki company ke liye kya zaroori hai?",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapki company ko bhi annual filings mein CFS prepare karni padti hai?",
+      "source": "Source: MCA / TaxGuru. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-30"
+}
