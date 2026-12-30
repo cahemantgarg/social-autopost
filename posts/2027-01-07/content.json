@@ -1,0 +1,89 @@
+{
+  "topic": "TDS on Property Purchased from NRI (Section 195 vs 194-IA)",
+  "why_trending": "Property buyers frequently face heavy tax notices and interest by mistakenly deducting only 1% TDS under Section 194-IA instead of Section 195 when buying from NRI sellers.",
+  "sources": [
+    "https://incometaxindia.gov.in",
+    "https://taxguru.in/income-tax/nri-property-sale-new-tds-rules-form-128-and-repatriation.html"
+  ],
+  "linkedin_post": "Ghar khareeda, TDS bhi kaata, fir bhi Income Tax ka notice aa gaya?\n\nAaj ek client office aaye, kaafi pareshan the. Unhone Gurugram mein ek residential flat khareeda tha. Registry ke dauran unhone 1% TDS kaat kar Form 26QB file kar diya, jaisa aamtaur par resident properties mein hota hai.\n\nLekin unhe ye dhyaan nahi raha ki seller Non-Resident Indian (NRI) the.\n\nAb Income Tax department se short-deduction aur interest ka notice aa gaya. Kyun? Samajhiye ye zaroori tax niyam:\n\n✔️ Resident seller par Section 194-IA ke tehat 1% TDS lagta hai (agar consideration ₹50 lakh se zyada ho).\n\n✔️ NRI seller ke case mein Section 195 lagu hota hai, jahan TDS capital gains tax rate (plus surcharge aur cess) par kaatna anivarya hai.\n\n✔️ NRI transaction ke liye buyer ko TAN lena padta hai aur Form 27Q ke zariye quarterly return bharni hoti hai. Form 26QB yahan valid nahi hota.\n\n✔️ Agar seller ko lower rate par TDS katwana hai, toh unhe pehle Section 197 ke tehat Lower/Nil Deduction Certificate lena chahiye.\n\nAgar buyer ne galat provision mein kam TDS kaata, toh kanoonan buyer ko 'assessee-in-default' maan kar baki tax aur interest buyer se hi vasool kiya ja sakta hai.\n\nProperty deal final karne se pehle kya aap seller ka residential status check karte hain? Comment mein apni rai zaroor share karein.\n\n#IncomeTax #NRIProperty #TDS #PropertyPurchase #Gurugram #Rohini #Pitampura #DelhiBusiness #CharteredAccountant",
+  "instagram_caption": "NRI seller se property khareed rahe hain? Ye 1% TDS wali chook aapko bohot bhaari pad sakti hai! ⚠️\n\nHaal hi mein ek buyer office aaye jinhone normal process samajhkar NRI seller se khareedi property par sirf 1% TDS deduct kar liya. Nateeja? Department ne Section 195 ke tehat short-deduction aur interest ka demand notice bhej diya.\n\n✔️ Section 194-IA (1% TDS) sirf Resident seller par lagu hota hai.\n✔️ NRI seller ke case mein Section 195 apply hota hai aur full capital gains rate par TDS katna hota hai.\n✔️ Iske liye buyer ke paas TAN hona aur Form 27Q file karna mandatory hai.\n✔️ Tax liability kam karne ke liye NRI seller ko pehle Section 197 ke tehat Lower Deduction Certificate lena chahiye.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapko property deal mein seller ka tax residency status verify karne ka rule pata tha?\n\nSource: Income-tax Act, Section 195 & Section 194-IA. Sirf jaankari ke liye.\n\n#Gurugram #Delhi #Rohini #Pitampura #IncomeTax #TDS #NRIProperty #RealEstateTax #TaxCompliance #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "INCOME TAX ALERT",
+      "kicker": "CLIENT CASE STUDY",
+      "title": "NRI Seller Se Flat Khareeda? *Badi Bhool* Se Bachein!",
+      "sub": "1% TDS kaatne ke baad bhi aa sakta hai bhaari tax demand notice.",
+      "chips": [
+        [
+          "🏠",
+          "Property Deal"
+        ],
+        [
+          "⚠️",
+          "Sec 195 vs 194-IA"
+        ],
+        [
+          "📄",
+          "TAN Mandate"
+        ]
+      ],
+      "badge_icon": "⚠️",
+      "badge_small": "NRI Property TDS",
+      "badge_big": "Section 195"
+    },
+    {
+      "type": "text",
+      "tag": "KYA HUA THA?",
+      "title": "Ek Asli Mamla Samajhiye",
+      "paras": [
+        "Ek buyer ne Gurugram mein flat khareeda aur 1% TDS kaat kar PAN-based Form 26QB jama kar diya.",
+        "Seller NRI the, jahan Section 195 lagta hai. Department ne buyer ko short deduction of tax ka notice bhej diya.",
+        "Kanoon ke mutabiq buyer ko 'assessee-in-default' maana gaya aur baki tax buyer se recover karne ki karyavahi hui."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "KNOW THE DIFFERENCE",
+      "title": "Resident vs NRI Seller TDS",
+      "cards": [
+        {
+          "label": "Resident Seller",
+          "what": "Section 194-IA",
+          "limit_small": "TDS Rate",
+          "limit_big": "Flat 1%",
+          "pay_small": "Filing Form",
+          "pay_big": "Form 26QB (PAN)"
+        },
+        {
+          "label": "NRI Seller",
+          "what": "Section 195",
+          "limit_small": "TDS Rate",
+          "limit_big": "Full CG Rate",
+          "pay_small": "Filing Form",
+          "pay_big": "Form 27Q (TAN)"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "BUYER CHECKLIST",
+      "title": "Deal Se Pehle Ye 4 Baatein Jaanein",
+      "items": [
+        "Agreement se pehle seller ka tax residential status zaroor confirm karein.",
+        "Agar seller NRI hai, toh buyer ko TAN lena anivarya hai.",
+        "Lower TDS rate ke liye seller ko Section 197 certificate lene ko kahein.",
+        "Certificate na hone par applicable full capital gains rate par TDS katein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "SAVDHANI HI BACHAV HAI",
+      "title": "Ek Chhoti Si Chook, Bada Nuksan",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapko pata tha ki NRI se flat lene par buyer ko TAN lena padta hai?",
+      "source": "Source: Income-tax Act, Section 195 & Section 194-IA. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2026-12-31"
+}
