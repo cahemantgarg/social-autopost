@@ -1,8 +1,8 @@
 {
   "plan": {
     "ok": true,
-    "time": "31 Dec 2026, 01:25 AM",
-    "message": "Nayi posts taiyaar: 07 Jan: TDS on Property Purchased from NRI (Section 195 vs 194-IA)"
+    "time": "01 Jan 2027, 01:46 AM",
+    "message": "Nayi posts taiyaar: 08 Jan: GST Circular on Past Classification Disputes and Pending Litigation"
   },
   "health": {
     "linkedin": {
@@ -11,18 +11,18 @@
       "expires": "2027-02-08"
     },
     "instagram": {
-      "ok": true,
-      "message": "Chal raha hai (@applygstregistration) | token kabhi expire nahi hoga"
+      "ok": false,
+      "message": "Instagram connection mein dikkat: Instagram error on applygstregistration: Cannot call API for app 1442069837694204 on behalf of user 28738115595865536"
     },
     "gemini": {
       "ok": true,
       "message": "Model gemini-3.8-flash: chal raha hai"
     },
-    "time": "31 Dec 2026, 01:25 AM"
+    "time": "01 Jan 2027, 01:46 AM"
   },
   "publish": {
-    "ok": true,
-    "time": "31 Dec 2026, 01:24 AM",
-    "message": "📌 Aaj ka topic: GSTR-2A vs 3B ITC Mismatch and Section 74 Notices | ✅ LinkedIn: https://www.linkedin.com/feed/update/urn:li:ugcPost:7544128657490059265/ | ✅ Instagram: https://www.instagram.com/p/DhlczLGjePN/"
+    "ok": false,
+    "time": "01 Jan 2027, 01:45 AM",
+    "message": "01 Jan ki post nahi gayi (publish): ❌ Instagram fail: Instagram error on applygstregistration/media: Cannot call API for app 1442069837694204 on behalf of user 28738115595865536"
   }
 }
