@@ -1,0 +1,79 @@
+{
+  "topic": "CBIC Directive: Portal First, Paper Later for GST Scrutiny",
+  "why_trending": "CBIC has instructed field formations to verify taxpayer data directly from the GST portal before seeking voluminous physical records or issuing generic notices.",
+  "sources": [
+    "https://www.cbic.gov.in",
+    "https://taxguru.in/goods-and-service-tax/portal-first-paper-later-government-direction-reduce-gst-compliance-burden.html"
+  ],
+  "linkedin_post": "Is hafte GST scrutiny aur inquiry ke tareeqe me ek bada badlaav aaya hai, jisse traders aur MSMEs ko badi rahat mil sakti hai.\n\nCentral tax authorities ne officers ko clear nirdesh diye hain: \"Portal First, Paper Later\".\n\nAksar dekha gaya hai ki audit ya scrutiny notice aate hi business owners se pichhle saalon ke saare purchase bills, sales ledgers aur bank statements ek saath maang liye jaate the. Lekin ab guidelines ke mutabik:\n\n✔️ Portal data verify karna pehle zaroori: GSTR-1, GSTR-3B, GSTR-2B, e-Way bills aur e-Invoices portal par pehle se darj hain. Officers ko pehle system data ka audit karna hoga.\n✔️ Blanket notices par rok: Bina specific discrepancy ya mismatch bataye \"saare documents jama karein\" jaisa generic notice nahi bheja jana chahiye.\n✔️ Sirf specific non-portal records: Wahi documents maange ja sakte hain jo system par nahi hain, jaise physical delivery proof ya internal stock registers.\n✔️ Digital communication: Scrutiny ke liye physical visits ke bajaye portal ke through targeted clarifications ko badhaava milega.\n\nAgar kisi notice me wahi data maanga jaye jo portal par already uploaded hai, toh ghabraye bina portal reference ke saath point-to-point reply file karein.\n\nKya aapke business ko kabhi portal par filed data ke liye physical bills jama karne ka notice mila hai? Comments me batayein.\n\n#GST #CBIC #GSTNotice #DelhiBusiness #Gurugram #Rohini #Pitampura #CharteredAccountant",
+  "instagram_caption": "GST scrutiny aur document verification me is hafte ek bada aur zaroori badlaav hua hai! ⚖️\n\nAksar Delhi aur Gurugram ke traders aur MSMEs broad notices se pareshan rehte the, jisme pichhle saalon ke saare purchase bills, ledgers aur statements maang liye jaate the. Ab CBIC ne \"Portal First, Paper Later\" ki policy par zor diya hai.\n\nIs naye badlaav ke mukhya points:\n✔️ Online data pehle verify hoga: GSTR-1, GSTR-3B, GSTR-2B aur e-Invoices ka data officers pehle portal se khud check karenge.\n✔️ Generic document demand par rok: Bina specific discrepancy bataye pure saal ke physical records nahi maange ja sakte.\n✔️ Sirf non-portal records ki maang: Wahi documents maange jayenge jo system par uplabdh nahi hain, jaise internal stock registers.\n✔️ Transparency aur ease: Unnecessary physical visits ke badle portal ke through hi reply aur verification ko preference di jayegi.\n\nPoori jaankari ke liye slides swipe karein 👉\n\nKya aapko bhi kabhi kisi aise notice ka samna karna pada jisme online file kiye hue data ke documents dubara maange gaye the? Comments me batayein!\n\nSource: CBIC Official Directives on GST Scrutiny. Sirf jaankari ke liye.\n\n#GST #GSTNotice #CBIC #MSMEIndia #DelhiBusiness #Gurugram #Delhi #Rohini #Pitampura #CharteredAccountant",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "GST SCRUTINY REFORM",
+      "kicker": "IS HAFTE KYA BADLA",
+      "title": "GST Notice Me *Paperwork* Ka Bojh Kam?",
+      "sub": "CBIC ka naya nirdesh: Pehle portal, fir paper!",
+      "chips": [
+        "🏢 MSME Relief",
+        "📑 No Blanket Notice",
+        "💻 Portal First"
+      ],
+      "badge_icon": "⚖️",
+      "badge_small": "CBIC Directive",
+      "badge_big": "Portal First"
+    },
+    {
+      "type": "text",
+      "tag": "KYA BADLA HAI?",
+      "title": "Officers Har Document Routine Me Nahi Maangenge",
+      "paras": [
+        "Pehle notice aate hi saare purchase bills, sale ledgers aur physical files maang li jaati thi, jisse business owners pareshan hote the.",
+        "Nayi guidelines ke mutabik jo data portal par pehle se darj hai, use dubara physical form me maangne ke bajaye officer pehle online check karenge."
+      ]
+    },
+    {
+      "type": "compare",
+      "tag": "PURANA VS NAYA",
+      "title": "Document Scrutiny Me Bada Farak",
+      "cards": [
+        {
+          "label": "Pehle (Old Practice)",
+          "what": "Generic notices for routine files",
+          "limit_small": "Document Demand",
+          "limit_big": "All Bills & Ledgers",
+          "pay_small": "Taxpayer Burden",
+          "pay_big": "Heavy Paperwork"
+        },
+        {
+          "label": "Ab (New Directive)",
+          "what": "System data verified first",
+          "limit_small": "Document Demand",
+          "limit_big": "Only Missing Data",
+          "pay_small": "Taxpayer Burden",
+          "pay_big": "Minimal Paperwork"
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "tag": "ACTION POINTS",
+      "title": "Notice Aaye Toh Kya Dhyan Rakhein?",
+      "items": [
+        "Notice me specific discrepancy aur relevant financial year dhyan se check karein.",
+        "GSTR-1, 2B ya e-Invoicing data ka reference point-to-point reply me dein.",
+        "Bina specific reason maange gaye bulky records par portal records quote karein.",
+        "Har response GST portal par timely file karke digital acknowledgment preserve karein."
+      ]
+    },
+    {
+      "type": "closing",
+      "tag": "AAPSE SAWAAL",
+      "title": "Tax Compliance Simplified",
+      "q_small": "Aapse sawaal",
+      "question": "Kya aapke business ko kabhi portal par filed data ke liye physical bills jama karne ka notice mila hai?",
+      "source": "Source: CBIC Official Directives on GST Scrutiny. Sirf jaankari ke liye."
+    }
+  ],
+  "prepared_on": "2027-01-02"
+}

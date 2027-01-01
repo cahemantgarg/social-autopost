@@ -1,8 +1,8 @@
 {
   "plan": {
     "ok": true,
-    "time": "01 Jan 2027, 01:46 AM",
-    "message": "Nayi posts taiyaar: 08 Jan: GST Circular on Past Classification Disputes and Pending Litigation"
+    "time": "02 Jan 2027, 02:00 AM",
+    "message": "Nayi posts taiyaar: 09 Jan: CBIC Directive: Portal First, Paper Later for GST Scrutiny"
   },
   "health": {
     "linkedin": {
@@ -18,11 +18,11 @@
       "ok": true,
       "message": "Model gemini-3.8-flash: chal raha hai"
     },
-    "time": "01 Jan 2027, 09:33 PM"
+    "time": "02 Jan 2027, 02:00 AM"
   },
   "publish": {
     "ok": false,
-    "time": "01 Jan 2027, 09:33 PM",
-    "message": "01 Jan ki post nahi gayi (publish): ❌ Instagram fail: Instagram error on applygstregistration/media: Cannot call API for app 1442069837694204 on behalf of user 28738115595865536"
+    "time": "02 Jan 2027, 01:58 AM",
+    "message": "02 Jan ki post nahi gayi (publish): ❌ Instagram fail: Instagram error on applygstregistration/media: Cannot call API for app 1442069837694204 on behalf of user 28738115595865536"
   }
 }
