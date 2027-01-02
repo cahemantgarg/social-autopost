@@ -12,17 +12,18 @@
     },
     "instagram": {
       "ok": false,
-      "message": "Instagram connection mein dikkat: Instagram error on applygstregistration: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      "message": "Chal raha hai (@applygstregistration) | token 02 Jan 2027 ko khatam hoga",
+      "expires": "2027-01-02"
     },
     "gemini": {
       "ok": true,
       "message": "Model gemini-3.8-flash: chal raha hai"
     },
-    "time": "02 Jan 2027, 08:17 PM"
+    "time": "02 Jan 2027, 08:32 PM"
   },
   "publish": {
     "ok": true,
-    "time": "02 Jan 2027, 08:17 PM",
+    "time": "02 Jan 2027, 08:32 PM",
     "message": "📌 Aaj ka topic: GST Council 57th Meeting Recommendations on Arrest Powers and Notices"
   }
 }
