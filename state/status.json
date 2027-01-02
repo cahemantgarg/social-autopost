@@ -11,19 +11,19 @@
       "expires": "2027-02-08"
     },
     "instagram": {
-      "ok": false,
-      "message": "Chal raha hai (@applygstregistration) | token 02 Jan 2027 ko khatam hoga",
-      "expires": "2027-01-02"
+      "ok": true,
+      "message": "Chal raha hai (@applygstregistration) | token 03 Mar 2027 ko khatam hoga",
+      "expires": "2027-03-03"
     },
     "gemini": {
       "ok": true,
       "message": "Model gemini-3.8-flash: chal raha hai"
     },
-    "time": "02 Jan 2027, 08:44 PM"
+    "time": "02 Jan 2027, 08:53 PM"
   },
   "publish": {
     "ok": true,
-    "time": "02 Jan 2027, 08:44 PM",
+    "time": "02 Jan 2027, 08:53 PM",
     "message": "📌 Aaj ka topic: GST Council 57th Meeting Recommendations on Arrest Powers and Notices"
   }
 }
