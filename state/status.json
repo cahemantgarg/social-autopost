@@ -18,11 +18,11 @@
       "ok": true,
       "message": "Model gemini-3.8-flash: chal raha hai"
     },
-    "time": "02 Jan 2027, 02:00 AM"
+    "time": "02 Jan 2027, 05:35 PM"
   },
   "publish": {
     "ok": false,
-    "time": "02 Jan 2027, 01:58 AM",
+    "time": "02 Jan 2027, 05:35 PM",
     "message": "02 Jan ki post nahi gayi (publish): ❌ Instagram fail: Instagram error on applygstregistration/media: Cannot call API for app 1442069837694204 on behalf of user 28738115595865536"
   }
 }
