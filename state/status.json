@@ -11,18 +11,18 @@
       "expires": "2027-02-08"
     },
     "instagram": {
-      "ok": true,
-      "message": "Chal raha hai (@applygstregistration) | token kabhi expire nahi hoga"
+      "ok": false,
+      "message": "Instagram connection mein dikkat: Instagram error on applygstregistration: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     },
     "gemini": {
       "ok": true,
       "message": "Model gemini-3.8-flash: chal raha hai"
     },
-    "time": "02 Jan 2027, 08:08 PM"
+    "time": "02 Jan 2027, 08:17 PM"
   },
   "publish": {
     "ok": true,
-    "time": "02 Jan 2027, 08:08 PM",
-    "message": "📌 Aaj ka topic: GST Council 57th Meeting Recommendations on Arrest Powers and Notices | ✅ Instagram: https://www.instagram.com/p/Dhsm-9-l4bk/"
+    "time": "02 Jan 2027, 08:17 PM",
+    "message": "📌 Aaj ka topic: GST Council 57th Meeting Recommendations on Arrest Powers and Notices"
   }
 }
